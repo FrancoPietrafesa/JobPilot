@@ -88,7 +88,6 @@
                      "postedAt":  "2026-11-07 · Remotive",
                      "location":  "Worldwide",
                      "url":  "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
-                     "contactEmail":  "",
                      "outreachMessage":  "Hi Unio Digital Hiring Team,\n\nI am reaching out to apply for the Tier III Service Desk Engineer role. Based in Buenos Aires, Argentina (Remote / Contractor, full availability), I bring 4+ years of hands-on experience currently at Telefonica (Cloud Engineer / QA) and previously at TestRigor, NewFold Digital, and Rappi, along with Advanced English (C1).\n\nPlease find my tailored CV attached for your consideration.\n\nBest regards,\nFranco Pietrafesa\nfrancopietra01@gmail.com | +011 3669 2718\nhttps://www.linkedin.com/in/franco-pietrafesa/",
                      "cv":  {
                                 "summary":  "Bilingual Technical Support Specialist with 4+ years supporting enterprise web and cloud systems, diagnosing API issues, configuring server connections, and delivering fast ticket resolution in Jira.",
@@ -99,7 +98,9 @@
                                                    "TestRigor (Jan 2024 – Oct 2025) · QA Analyst: Investigated user-facing platform defects, documented reproduction steps in Jira, and verified bug resolutions.",
                                                    "Education: Computer Engineering student (UNTREF), Advanced English (C1), Python Diploma (Univ. of Michigan), SQL in Data Science."
                                                ]
-                            }
+                            },
+                     "contactEmail":  "info@unio.digital",
+                     "status":  "sent"
                  },
                  {
                      "id":  "unio-digital-tech-support-specialist-2026-12-01",
@@ -111,7 +112,6 @@
                      "postedAt":  "2026-11-07 · Remotive",
                      "location":  "Worldwide",
                      "url":  "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
-                     "contactEmail":  "",
                      "outreachMessage":  "Hi Unio Digital Hiring Team,\n\nI am reaching out to apply for the Tier III Service Desk Engineer role. Based in Buenos Aires, Argentina (Remote / Contractor, full availability), I bring 4+ years of hands-on experience currently at Telefonica (Cloud Engineer / QA) and previously at TestRigor, NewFold Digital, and Rappi, along with Advanced English (C1).\n\nPlease find my tailored CV attached for your consideration.\n\nBest regards,\nFranco Pietrafesa\nfrancopietra01@gmail.com | +011 3669 2718\nhttps://www.linkedin.com/in/franco-pietrafesa/",
                      "cv":  {
                                 "summary":  "Bilingual Technical Support Specialist with 4+ years supporting enterprise web and cloud systems, diagnosing API issues, configuring server connections, and delivering fast ticket resolution in Jira.",
@@ -122,7 +122,9 @@
                                                    "TestRigor (Jan 2024 – Oct 2025) · QA Analyst: Investigated user-facing platform defects, documented reproduction steps in Jira, and verified bug resolutions.",
                                                    "Education: Computer Engineering student (UNTREF), Advanced English (C1), Python Diploma (Univ. of Michigan), SQL in Data Science."
                                                ]
-                            }
+                            },
+                     "contactEmail":  "info@unio.digital",
+                     "status":  "sent"
                  },
                  {
                      "id":  "fluence-international-inc-tech-support-specialist-2026-12-01",
