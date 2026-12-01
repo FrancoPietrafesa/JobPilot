@@ -8,6 +8,192 @@
                   },
     "generatedAt":  "2026-12-01",
     "jobs":  [
-
+                 {
+                     "id":  "fluence-international-inc-qa-2026-12-01",
+                     "role":  "QA",
+                     "language":  "en",
+                     "title":  "Full-Stack Developer",
+                     "company":  "Fluence International, Inc.",
+                     "author":  "Fluence International, Inc. Hiring Team",
+                     "postedAt":  "2026-11-29 · Remotive",
+                     "location":  "Worldwide",
+                     "url":  "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+                     "outreachMessage":  "Hi Fluence International, Inc. Hiring Team,\n\nI am reaching out to apply for the Full-Stack Developer role. Based in Buenos Aires, Argentina (Remote / Contractor, full availability), I bring 4+ years of hands-on experience currently at Telefonica (Cloud Engineer / QA) and previously at TestRigor, NewFold Digital, and Rappi, along with Advanced English (C1).\n\nPlease find my tailored CV attached for your consideration.\n\nBest regards,\nFranco Pietrafesa\nfrancopietra01@gmail.com | +011 3669 2718\nhttps://www.linkedin.com/in/franco-pietrafesa/",
+                     "cv":  {
+                                "summary":  "QA Engineer with 4+ years of experience in manual and API testing of SaaS and web platforms, defect lifecycle management in Jira, and release verification across Agile teams with Advanced English (C1).",
+                                "stack":  "Postman, GraphQL, REST API, Playwright, Cypress, Selenium, TestRigor, Jira, Xray, JavaScript, SQL, GitLab CI",
+                                "headline":  "Senior QA Engineer | GraphQL \u0026 REST API Validation | Playwright \u0026 Cypress",
+                                "highlights":  [
+                                                   "Telefonica (Mar 2023 – Present) · Cloud Engineer / QA: Executed functional, regression, smoke, and exploratory testing across SaaS products; validated REST \u0026 GraphQL APIs with Postman.",
+                                                   "TestRigor (Jan 2024 – Oct 2025) · QA Analyst: Performed manual and automated QA for web platforms, validated GraphQL mutations and queries, and tracked defects in Jira.",
+                                                   "Rappi, SA. (Mar 2022 – Dec 2022) · QA Analyst: Designed test scenarios, executed functional/regression suites, and utilized SQL queries for backend data verification."
+                                               ]
+                            },
+                     "contactEmail":  "techjobs@fluencetraining.com",
+                     "status":  "sent"
+                 },
+                 {
+                     "id":  "steward-web-development-qa-2026-12-01",
+                     "role":  "QA",
+                     "language":  "en",
+                     "title":  "WordPress Theme \u0026 Plugin Developer",
+                     "company":  "Steward Web Development",
+                     "author":  "Steward Web Development Hiring Team",
+                     "postedAt":  "2026-11-24 · Remotive",
+                     "location":  "Americas, LATAM, Canada, USA timezones",
+                     "url":  "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
+                     "contactEmail":  "",
+                     "outreachMessage":  "Hi Steward Web Development Hiring Team,\n\nI am reaching out to apply for the WordPress Theme \u0026 Plugin Developer role. Based in Buenos Aires, Argentina (Remote / Contractor, full availability), I bring 4+ years of hands-on experience currently at Telefonica (Cloud Engineer / QA) and previously at TestRigor, NewFold Digital, and Rappi, along with Advanced English (C1).\n\nPlease find my tailored CV attached for your consideration.\n\nBest regards,\nFranco Pietrafesa\nfrancopietra01@gmail.com | +011 3669 2718\nhttps://www.linkedin.com/in/franco-pietrafesa/",
+                     "cv":  {
+                                "summary":  "QA Engineer with 4+ years of experience in manual and API testing of SaaS and web platforms, defect lifecycle management in Jira, and release verification across Agile teams with Advanced English (C1).",
+                                "stack":  "Postman, GraphQL, REST API, Playwright, Cypress, Selenium, TestRigor, Jira, Xray, JavaScript, SQL, GitLab CI",
+                                "headline":  "Senior QA Engineer | GraphQL \u0026 REST API Validation | Playwright \u0026 Cypress",
+                                "highlights":  [
+                                                   "Telefonica (Mar 2023 – Present) · Cloud Engineer / QA: Executed functional, regression, smoke, and exploratory testing across SaaS products; validated REST \u0026 GraphQL APIs with Postman.",
+                                                   "TestRigor (Jan 2024 – Oct 2025) · QA Analyst: Performed manual and automated QA for web platforms, validated GraphQL mutations and queries, and tracked defects in Jira.",
+                                                   "Rappi, SA. (Mar 2022 – Dec 2022) · QA Analyst: Designed test scenarios, executed functional/regression suites, and utilized SQL queries for backend data verification."
+                                               ]
+                            }
+                 },
+                 {
+                     "id":  "coalition-technologies-qa-2026-12-01",
+                     "role":  "QA",
+                     "language":  "en",
+                     "title":  "Remote Office Assistant",
+                     "company":  "Coalition Technologies ",
+                     "author":  "Coalition Technologies  Hiring Team",
+                     "postedAt":  "2026-11-11 · Remotive",
+                     "location":  "Worldwide",
+                     "url":  "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
+                     "contactEmail":  "",
+                     "outreachMessage":  "Hi Coalition Technologies  Hiring Team,\n\nI am reaching out to apply for the Remote Office Assistant role. Based in Buenos Aires, Argentina (Remote / Contractor, full availability), I bring 4+ years of hands-on experience currently at Telefonica (Cloud Engineer / QA) and previously at TestRigor, NewFold Digital, and Rappi, along with Advanced English (C1).\n\nPlease find my tailored CV attached for your consideration.\n\nBest regards,\nFranco Pietrafesa\nfrancopietra01@gmail.com | +011 3669 2718\nhttps://www.linkedin.com/in/franco-pietrafesa/",
+                     "cv":  {
+                                "summary":  "QA Engineer with 4+ years of experience in manual and API testing of SaaS and web platforms, defect lifecycle management in Jira, and release verification across Agile teams with Advanced English (C1).",
+                                "stack":  "Postman, GraphQL, REST API, Playwright, Cypress, Selenium, TestRigor, Jira, Xray, JavaScript, SQL, GitLab CI",
+                                "headline":  "Senior QA Engineer | GraphQL \u0026 REST API Validation | Playwright \u0026 Cypress",
+                                "highlights":  [
+                                                   "Telefonica (Mar 2023 – Present) · Cloud Engineer / QA: Executed functional, regression, smoke, and exploratory testing across SaaS products; validated REST \u0026 GraphQL APIs with Postman.",
+                                                   "TestRigor (Jan 2024 – Oct 2025) · QA Analyst: Performed manual and automated QA for web platforms, validated GraphQL mutations and queries, and tracked defects in Jira.",
+                                                   "Rappi, SA. (Mar 2022 – Dec 2022) · QA Analyst: Designed test scenarios, executed functional/regression suites, and utilized SQL queries for backend data verification."
+                                               ]
+                            }
+                 },
+                 {
+                     "id":  "unio-digital-tech-support-specialist-2026-12-01",
+                     "role":  "Tech Support Specialist",
+                     "language":  "en",
+                     "title":  "Tier III Service Desk Engineer",
+                     "company":  "Unio Digital",
+                     "author":  "Unio Digital Hiring Team",
+                     "postedAt":  "2026-11-07 · Remotive",
+                     "location":  "Worldwide",
+                     "url":  "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
+                     "contactEmail":  "",
+                     "outreachMessage":  "Hi Unio Digital Hiring Team,\n\nI am reaching out to apply for the Tier III Service Desk Engineer role. Based in Buenos Aires, Argentina (Remote / Contractor, full availability), I bring 4+ years of hands-on experience currently at Telefonica (Cloud Engineer / QA) and previously at TestRigor, NewFold Digital, and Rappi, along with Advanced English (C1).\n\nPlease find my tailored CV attached for your consideration.\n\nBest regards,\nFranco Pietrafesa\nfrancopietra01@gmail.com | +011 3669 2718\nhttps://www.linkedin.com/in/franco-pietrafesa/",
+                     "cv":  {
+                                "summary":  "Bilingual Technical Support Specialist with 4+ years supporting enterprise web and cloud systems, diagnosing API issues, configuring server connections, and delivering fast ticket resolution in Jira.",
+                                "stack":  "Jira, Confluence, Postman, REST API, GraphQL, MySQL, PostgreSQL, Linux/Bash, Splunk, Grafana, Kibana, AWS",
+                                "headline":  "Technical Support Specialist | Tier 1/2 SaaS Support, APIs \u0026 SQL Diagnostics (EN C1)",
+                                "highlights":  [
+                                                   "Telefonica (Mar 2023 – Present) · Cloud Engineer / QA: Configured, deployed, and maintained servers and database connections; diagnosed system anomalies and drafted incident reports.",
+                                                   "TestRigor (Jan 2024 – Oct 2025) · QA Analyst: Investigated user-facing platform defects, documented reproduction steps in Jira, and verified bug resolutions.",
+                                                   "Education: Computer Engineering student (UNTREF), Advanced English (C1), Python Diploma (Univ. of Michigan), SQL in Data Science."
+                                               ]
+                            }
+                 },
+                 {
+                     "id":  "unio-digital-tech-support-specialist-2026-12-01",
+                     "role":  "Tech Support Specialist",
+                     "language":  "en",
+                     "title":  "Tier III Service Desk Engineer",
+                     "company":  "Unio Digital",
+                     "author":  "Unio Digital Hiring Team",
+                     "postedAt":  "2026-11-07 · Remotive",
+                     "location":  "Worldwide",
+                     "url":  "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
+                     "contactEmail":  "",
+                     "outreachMessage":  "Hi Unio Digital Hiring Team,\n\nI am reaching out to apply for the Tier III Service Desk Engineer role. Based in Buenos Aires, Argentina (Remote / Contractor, full availability), I bring 4+ years of hands-on experience currently at Telefonica (Cloud Engineer / QA) and previously at TestRigor, NewFold Digital, and Rappi, along with Advanced English (C1).\n\nPlease find my tailored CV attached for your consideration.\n\nBest regards,\nFranco Pietrafesa\nfrancopietra01@gmail.com | +011 3669 2718\nhttps://www.linkedin.com/in/franco-pietrafesa/",
+                     "cv":  {
+                                "summary":  "Bilingual Technical Support Specialist with 4+ years supporting enterprise web and cloud systems, diagnosing API issues, configuring server connections, and delivering fast ticket resolution in Jira.",
+                                "stack":  "Jira, Confluence, Postman, REST API, GraphQL, MySQL, PostgreSQL, Linux/Bash, Splunk, Grafana, Kibana, AWS",
+                                "headline":  "Technical Support Specialist | Tier 1/2 SaaS Support, APIs \u0026 SQL Diagnostics (EN C1)",
+                                "highlights":  [
+                                                   "Telefonica (Mar 2023 – Present) · Cloud Engineer / QA: Configured, deployed, and maintained servers and database connections; diagnosed system anomalies and drafted incident reports.",
+                                                   "TestRigor (Jan 2024 – Oct 2025) · QA Analyst: Investigated user-facing platform defects, documented reproduction steps in Jira, and verified bug resolutions.",
+                                                   "Education: Computer Engineering student (UNTREF), Advanced English (C1), Python Diploma (Univ. of Michigan), SQL in Data Science."
+                                               ]
+                            }
+                 },
+                 {
+                     "id":  "fluence-international-inc-tech-support-specialist-2026-12-01",
+                     "role":  "Tech Support Specialist",
+                     "language":  "en",
+                     "title":  "Full-Stack Developer",
+                     "company":  "Fluence International, Inc.",
+                     "author":  "Fluence International, Inc. Hiring Team",
+                     "postedAt":  "2026-11-29 · Remotive",
+                     "location":  "Worldwide",
+                     "url":  "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+                     "outreachMessage":  "Hi Fluence International, Inc. Hiring Team,\n\nI am reaching out to apply for the Full-Stack Developer role. Based in Buenos Aires, Argentina (Remote / Contractor, full availability), I bring 4+ years of hands-on experience currently at Telefonica (Cloud Engineer / QA) and previously at TestRigor, NewFold Digital, and Rappi, along with Advanced English (C1).\n\nPlease find my tailored CV attached for your consideration.\n\nBest regards,\nFranco Pietrafesa\nfrancopietra01@gmail.com | +011 3669 2718\nhttps://www.linkedin.com/in/franco-pietrafesa/",
+                     "cv":  {
+                                "summary":  "Bilingual Technical Support Specialist with 4+ years supporting enterprise web and cloud systems, diagnosing API issues, configuring server connections, and delivering fast ticket resolution in Jira.",
+                                "stack":  "Jira, Confluence, Postman, REST API, GraphQL, MySQL, PostgreSQL, Linux/Bash, Splunk, Grafana, Kibana, AWS",
+                                "headline":  "Technical Support Specialist | Tier 1/2 SaaS Support, APIs \u0026 SQL Diagnostics (EN C1)",
+                                "highlights":  [
+                                                   "Telefonica (Mar 2023 – Present) · Cloud Engineer / QA: Configured, deployed, and maintained servers and database connections; diagnosed system anomalies and drafted incident reports.",
+                                                   "TestRigor (Jan 2024 – Oct 2025) · QA Analyst: Investigated user-facing platform defects, documented reproduction steps in Jira, and verified bug resolutions.",
+                                                   "Education: Computer Engineering student (UNTREF), Advanced English (C1), Python Diploma (Univ. of Michigan), SQL in Data Science."
+                                               ]
+                            },
+                     "contactEmail":  "techjobs@fluencetraining.com",
+                     "status":  "sent"
+                 },
+                 {
+                     "id":  "fluence-international-inc-devops-2026-12-01",
+                     "role":  "DevOps",
+                     "language":  "en",
+                     "title":  "Full-Stack Developer",
+                     "company":  "Fluence International, Inc.",
+                     "author":  "Fluence International, Inc. Hiring Team",
+                     "postedAt":  "2026-11-29 · Remotive",
+                     "location":  "Worldwide",
+                     "url":  "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+                     "outreachMessage":  "Hi Fluence International, Inc. Hiring Team,\n\nI am reaching out to apply for the Full-Stack Developer role. Based in Buenos Aires, Argentina (Remote / Contractor, full availability), I bring 4+ years of hands-on experience currently at Telefonica (Cloud Engineer / QA) and previously at TestRigor, NewFold Digital, and Rappi, along with Advanced English (C1).\n\nPlease find my tailored CV attached for your consideration.\n\nBest regards,\nFranco Pietrafesa\nfrancopietra01@gmail.com | +011 3669 2718\nhttps://www.linkedin.com/in/franco-pietrafesa/",
+                     "cv":  {
+                                "summary":  "DevOps and Cloud Engineer with 4+ years of experience automating CI/CD workflows, containerizing environments with Docker, maintaining cloud servers, and monitoring system availability.",
+                                "stack":  "Docker, GitLab CI, Jenkins, AWS, Azure, GCP, Python, Bash, Grafana, Splunk, Kibana, PostgreSQL, MySQL",
+                                "headline":  "DevOps Engineer / SRE | CI/CD Pipelines, Docker, Multi-Cloud \u0026 Observability",
+                                "highlights":  [
+                                                   "Telefonica (Mar 2023 – Present) · Cloud Engineer / QA: Configured and maintained servers and database connections; verified release readiness and resolved incidents.",
+                                                   "Rappi, SA. (May 2022 – Aug 2022) · Software Engineer Backend: Automated development tasks, managed server libraries, and supported connection stability.",
+                                                   "Pipelines \u0026 Monitoring: GitLab CI, Jenkins, Docker, AWS, Azure, GCP, Python, Bash, Splunk, Grafana, and Kibana."
+                                               ]
+                            },
+                     "contactEmail":  "techjobs@fluencetraining.com",
+                     "status":  "sent"
+                 },
+                 {
+                     "id":  "steward-web-development-devops-2026-12-01",
+                     "role":  "DevOps",
+                     "language":  "en",
+                     "title":  "WordPress Theme \u0026 Plugin Developer",
+                     "company":  "Steward Web Development",
+                     "author":  "Steward Web Development Hiring Team",
+                     "postedAt":  "2026-11-24 · Remotive",
+                     "location":  "Americas, LATAM, Canada, USA timezones",
+                     "url":  "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
+                     "contactEmail":  "",
+                     "outreachMessage":  "Hi Steward Web Development Hiring Team,\n\nI am reaching out to apply for the WordPress Theme \u0026 Plugin Developer role. Based in Buenos Aires, Argentina (Remote / Contractor, full availability), I bring 4+ years of hands-on experience currently at Telefonica (Cloud Engineer / QA) and previously at TestRigor, NewFold Digital, and Rappi, along with Advanced English (C1).\n\nPlease find my tailored CV attached for your consideration.\n\nBest regards,\nFranco Pietrafesa\nfrancopietra01@gmail.com | +011 3669 2718\nhttps://www.linkedin.com/in/franco-pietrafesa/",
+                     "cv":  {
+                                "summary":  "DevOps and Cloud Engineer with 4+ years of experience automating CI/CD workflows, containerizing environments with Docker, maintaining cloud servers, and monitoring system availability.",
+                                "stack":  "Docker, GitLab CI, Jenkins, AWS, Azure, GCP, Python, Bash, Grafana, Splunk, Kibana, PostgreSQL, MySQL",
+                                "headline":  "DevOps Engineer / SRE | CI/CD Pipelines, Docker, Multi-Cloud \u0026 Observability",
+                                "highlights":  [
+                                                   "Telefonica (Mar 2023 – Present) · Cloud Engineer / QA: Configured and maintained servers and database connections; verified release readiness and resolved incidents.",
+                                                   "Rappi, SA. (May 2022 – Aug 2022) · Software Engineer Backend: Automated development tasks, managed server libraries, and supported connection stability.",
+                                                   "Pipelines \u0026 Monitoring: GitLab CI, Jenkins, Docker, AWS, Azure, GCP, Python, Bash, Splunk, Grafana, and Kibana."
+                                               ]
+                            }
+                 }
              ]
 }
