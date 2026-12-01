@@ -218,7 +218,8 @@
                                                    "Rappi, SA. (Mar 2022 – Dec 2022) · QA Analyst: Designed test scenarios, executed functional and regression suites in Scrum squads, and verified backend data using SQL."
                                                ],
                                 "stack":  "Postman, GraphQL, API REST, Playwright, Cypress, Selenium, TestRigor, Jira, Xray, JavaScript, SQL, GitLab CI"
-                            }
+                            },
+                     "status":  "sent"
                  },
                  {
                      "id":  "scopic-qa-2026-12-01",
@@ -241,7 +242,8 @@
                                                    "NewFold Digital (Dec 2022 – Mar 2023) · QA Tester: Validated UI layouts, cross-browser compatibility, and responsiveness on CMS platforms, executing regression test plans after system updates."
                                                ],
                                 "stack":  "Postman, GraphQL, API REST, Playwright, Cypress, Selenium, TestRigor, Jira, Xray, JavaScript, SQL, GitLab CI"
-                            }
+                            },
+                     "status":  "sent"
                  },
                  {
                      "id":  "bairesdev-tech-support-2026-12-01",
@@ -264,7 +266,8 @@
                                                    "Rappi, SA. (May 2022 – Aug 2022) · Software Engineer Backend: Automated operational tasks, managed server dependencies, and supported backend database connection stability."
                                                ],
                                 "stack":  "Jira, Confluence, Postman, REST API, GraphQL, SQL, MySQL, PostgreSQL, Linux/Bash, Splunk, Grafana, Kibana, AWS"
-                            }
+                            },
+                     "status":  "sent"
                  },
                  {
                      "id":  "10pines-tech-support-2026-12-01",
@@ -287,7 +290,8 @@
                                                    "Formación Técnica: Estudiante de Ingeniería en Computación (UNTREF), Diplomatura en Python, consultas SQL (MySQL, PostgreSQL) e inglés avanzado (C1)."
                                                ],
                                 "stack":  "Linux/Bash, Jira, Confluence, Postman, REST API, GraphQL, SQL, MySQL, PostgreSQL, Splunk, Grafana, Python"
-                            }
+                            },
+                     "status":  "sent"
                  },
                  {
                      "id":  "southworks-cloud-2026-12-01",
@@ -310,7 +314,8 @@
                                                    "Cloud \u0026 Automation Tools: Docker, GitLab CI, Jenkins, AWS, Azure, GCP, Python, Bash scripting, and observability with Splunk, Grafana, and Kibana."
                                                ],
                                 "stack":  "AWS, Azure, GCP, Docker, GitLab CI, Jenkins, Python, Bash, PostgreSQL, MySQL, Redis, Grafana, Splunk"
-                            }
+                            },
+                     "status":  "sent"
                  },
                  {
                      "id":  "rootstrap-cloud-2026-12-01",
@@ -333,7 +338,8 @@
                                                    "Platforms \u0026 Monitoring: Docker, GitLab CI, Jenkins, AWS, Azure, GCP, Python, Bash, PostgreSQL, MySQL, Redis, Splunk, Grafana."
                                                ],
                                 "stack":  "AWS, Azure, GCP, Docker, GitLab CI, Jenkins, Python, Bash, PostgreSQL, MySQL, Redis, Grafana, Splunk"
-                            }
+                            },
+                     "status":  "sent"
                  },
                  {
                      "id":  "ryzlabs-devops-2026-12-01",
@@ -356,7 +362,8 @@
                                                    "Pipelines \u0026 Observability: Built CI/CD workflows with GitLab CI \u0026 Jenkins; monitored logs and telemetry with Splunk, Grafana, and Kibana."
                                                ],
                                 "stack":  "Docker, GitLab CI, Jenkins, AWS, Azure, GCP, Python, Bash, Grafana, Splunk, Kibana, PostgreSQL, MySQL"
-                            }
+                            },
+                     "status":  "sent"
                  },
                  {
                      "id":  "pomelo-devops-2026-12-01",
@@ -379,7 +386,8 @@
                                                ],
                                 "stack":  "Docker, GitLab CI, Jenkins, AWS, Azure, GCP, Python, Bash, MySQL, PostgreSQL, Redis, Grafana, Splunk"
                             },
-                     "contactEmail":  "anywherewithpomelo@pomelofashion.com"
+                     "contactEmail":  "anywherewithpomelo@pomelofashion.com",
+                     "status":  "sent"
                  },
                  {
                      "id":  "3it-qa-2026-12-01",
@@ -402,7 +410,8 @@
                                                    "Rappi, SA. (Mar 2022 – Dic 2022) · QA Analyst: Diseño de escenarios de prueba en Scrum, ejecución de regresión y validación de datos backend con SQL."
                                                ]
                             },
-                     "contactEmail":  "careers@kaseya.com"
+                     "contactEmail":  "careers@kaseya.com",
+                     "status":  "sent"
                  },
                  {
                      "id":  "23people-qa-2026-12-01",
