@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-06T16:27:00-03:00",
+    "generatedAt":  "2026-12-07T12:14:00-03:00",
     "candidate":  {
                       "name":  "Franco Pietrafesa",
                       "email":  "francopietra01@gmail.com",
@@ -9,218 +9,229 @@
                   },
     "jobs":  [
                  {
-                     "id":  "2026-12-06-azumo-qa-manual",
+                     "id":  "2026-12-07-01-rapptr-labs-qa-analyst",
                      "role":  "QA",
                      "language":  "en",
-                     "title":  "QA Manual Engineer",
-                     "company":  "Azumo",
-                     "author":  "Azumo People Operations",
-                     "postedAt":  "2026-12-06",
-                     "location":  "Argentina / LATAM (Remote)",
-                     "url":  "https://azumo.com/join-our-team",
-                     "contactEmail":  "people@azumo.com",
-                     "outreachMessage":  "Hi Azumo team, I noticed your QA Manual Engineer opening for LATAM. With 4+ years of manual, exploratory, and API testing experience (REST \u0026 GraphQL with Postman, Jira, SQL, and SaaS platforms at Telefonica, TestRigor, and Rappi) plus C1 English, I would love to contribute to your nearshore engineering teams. I\u0027ve attached my tailored CV—happy to connect!",
+                     "title":  "QA Analyst (LATAM)",
+                     "company":  "Rapptr Labs",
+                     "author":  "Rapptr Labs Talent Team",
+                     "postedAt":  "2026-12-07",
+                     "location":  "Remote (Latin America)",
+                     "url":  "https://rapptrlabs.com/",
+                     "contactEmail":  "",
+                     "outreachMessage":  "Hi Rapptr Labs team! I\u0027m Franco Pietrafesa, a QA Engineer based in Buenos Aires with 4+ years of experience testing SaaS and web applications (functional, regression, smoke, and end-to-end testing) plus REST \u0026 GraphQL API validation with Postman and Jira defect tracking. I\u0027d love to contribute to your QA Analyst (LATAM) role—happy to share my tailored CV and discuss how I can support your product releases.",
                      "cv":  {
-                                "headline":  "QA Manual Engineer | SaaS, Web \u0026 API Testing (REST \u0026 GraphQL)",
-                                "summary":  "QA Engineer with 4+ years of experience performing manual, exploratory, functional, regression, and end-to-end testing across SaaS and web platforms, with strong expertise in REST and GraphQL API validation using Postman and Jira.",
+                                "headline":  "QA Analyst | Manual \u0026 API Testing (REST \u0026 GraphQL)",
+                                "summary":  "QA Engineer with 4+ years of experience in manual testing of SaaS and web-based applications, with strong expertise in API validation (REST and GraphQL), test planning, and defect lifecycle management in Agile/Scrum teams.",
                                 "highlights":  [
-                                                   "4+ years of manual, regression, smoke, and exploratory testing across SaaS products at Telefonica, TestRigor, NewFold Digital, and Rappi.",
-                                                   "Validated REST and GraphQL APIs (queries, mutations, payloads, error handling) using Postman and SQL for backend verification.",
-                                                   "Managed full defect lifecycles in Jira and collaborated in Agile/Scrum sprint planning and release readiness."
+                                                   "Execute functional, regression, smoke, exploratory, and end-to-end testing across SaaS products at Telefonica and TestRigor",
+                                                   "Validate REST and GraphQL APIs (queries, mutations, payloads, error handling) using Postman and SoapUI",
+                                                   "Track defects with clear reproduction steps and evidence in Jira, and verify backend data with SQL"
                                                ],
                                 "stack":  [
-                                              "Manual \u0026 Exploratory Testing",
-                                              "REST \u0026 GraphQL APIs",
-                                              "Postman",
-                                              "Jira",
-                                              "SQL (MySQL, PostgreSQL)",
                                               "Playwright",
                                               "Cypress",
-                                              "Selenium"
-                                          ]
-                            },
-                     "status":  "sent"
-                 },
-                 {
-                     "id":  "2026-12-06-stefanini-qa-functional",
-                     "role":  "QA",
-                     "language":  "es",
-                     "title":  "QA Functional",
-                     "company":  "Stefanini LATAM",
-                     "author":  "Stefanini LATAM Talent",
-                     "postedAt":  "2026-12-06",
-                     "location":  "Argentina \u0026 Colombia (Remoto)",
-                     "url":  "https://stefanini.com/es",
-                     "contactEmail":  "",
-                     "outreachMessage":  "Hola equipo de Stefanini LATAM, vi su búsqueda de QA Functional remoto para Argentina. Cuento con más de 4 años de experiencia en testing funcional, regresión y end-to-end sobre plataformas SaaS, validación de APIs REST y GraphQL con Postman, verificación en SQL y análisis de anomalías y logs (Splunk, Grafana, Kibana) en Telefonica, TestRigor y Rappi. Les comparto mi CV adaptado.",
-                     "cv":  {
-                                "headline":  "QA Functional Engineer | Testing Manual, APIs REST/GraphQL y Validación Backend",
-                                "summary":  "Ingeniero QA con más de 4 años de experiencia en testing funcional, de regresión y end-to-end en plataformas web y SaaS, validación de APIs REST/GraphQL, verificación de datos con SQL y gestión de defectos en Jira.",
-                                "highlights":  [
-                                                   "Testing funcional, smoke, regresión y end-to-end entre UI, APIs y backend en Telefonica, TestRigor, NewFold Digital y Rappi.",
-                                                   "Validación de APIs REST y GraphQL con Postman y consultas SQL (MySQL, PostgreSQL) para integridad de datos.",
-                                                   "Análisis de anomalías, reportes de incidentes y seguimiento de defectos en Jira bajo metodologías Agile/Scrum."
-                                               ],
-                                "stack":  [
-                                              "Testing Funcional y Regresión",
-                                              "REST \u0026 GraphQL",
+                                              "Selenium",
+                                              "TestRigor",
                                               "Postman",
+                                              "GraphQL",
+                                              "REST API",
                                               "Jira",
-                                              "SQL",
-                                              "Splunk / Grafana / Kibana",
-                                              "Playwright",
-                                              "Cypress"
+                                              "SQL"
                                           ]
                             }
                  },
                  {
-                     "id":  "2026-12-06-trinetix-tech-support-l2",
+                     "id":  "2026-12-07-02-stefanini-latam-qa-funcional",
+                     "role":  "QA",
+                     "language":  "es",
+                     "title":  "QA Funcional",
+                     "company":  "Stefanini LATAM",
+                     "author":  "Stefanini LATAM Talent Acquisition",
+                     "postedAt":  "2026-12-07",
+                     "location":  "Remoto (Argentina / Colombia)",
+                     "url":  "https://stefanini.com/en/careers",
+                     "contactEmail":  "",
+                     "outreachMessage":  "Hola equipo de Stefanini LATAM! Soy Franco Pietrafesa, QA Engineer de Buenos Aires con más de 4 años de experiencia en testing manual funcional, regresión y end-to-end sobre plataformas SaaS y web (Telefonica, TestRigor, Rappi, NewFold Digital). Manejo validación de APIs REST/GraphQL con Postman, SQL para verificación de datos, Jira y análisis de logs con Grafana, Splunk y Kibana. Me interesa mucho la posición de QA Funcional remoto y quedo a disposición para conversar.",
+                     "cv":  {
+                                "headline":  "QA Funcional | Testing Manual, Web, APIs (REST \u0026 GraphQL) y SQL",
+                                "summary":  "Ingeniero de QA con más de 4 años de experiencia en testing manual de aplicaciones web y SaaS, validación de APIs REST y GraphQL, análisis de logs y gestión del ciclo de vida de defectos en entornos Agile/Scrum.",
+                                "highlights":  [
+                                                   "Ejecución de testing funcional, de regresión, smoke, exploratorio y end-to-end en Telefonica y TestRigor",
+                                                   "Validación de APIs REST y GraphQL con Postman y verificación de datos en backend con SQL",
+                                                   "Seguimiento de defectos en Jira y análisis de anomalías y logs mediante Splunk, Grafana y Kibana"
+                                               ],
+                                "stack":  [
+                                              "Postman",
+                                              "GraphQL",
+                                              "API REST",
+                                              "Jira",
+                                              "SQL",
+                                              "Splunk",
+                                              "Grafana",
+                                              "Kibana",
+                                              "Playwright"
+                                          ]
+                            }
+                 },
+                 {
+                     "id":  "2026-12-07-03-donweb-cloud-support",
+                     "role":  "Tech Support Specialist",
+                     "language":  "es",
+                     "title":  "Cloud Technical Support Specialist",
+                     "company":  "DonWeb",
+                     "author":  "DonWeb Talento / RRHH",
+                     "postedAt":  "2026-12-07",
+                     "location":  "Argentina (Remoto)",
+                     "url":  "https://donweb.com",
+                     "outreachMessage":  "Hola equipo de DonWeb! Soy Franco Pietrafesa, Cloud Engineer y Especialista Técnico basado en Buenos Aires. En Telefonica y Rappi trabajé configurando, desplegando y manteniendo servidores y conexiones a bases de datos para garantizar disponibilidad, además de analizar anomalías y elaborar reportes de incidentes usando Grafana, Splunk, Kibana, Bash y Python. Me encantaría postularme al rol de Cloud Technical Support Specialist remoto.",
+                     "cv":  {
+                                "headline":  "Especialista en Soporte Técnico Cloud | Infraestructura, Servidores, Bases de Datos y Monitoreo",
+                                "summary":  "Profesional de tecnología con experiencia en ingeniería cloud, soporte técnico, administración de servidores y bases de datos, monitoreo de sistemas y análisis de incidentes en plataformas SaaS y web.",
+                                "highlights":  [
+                                                   "Configuración, despliegue y mantenimiento de servidores y conexiones a bases de datos en Telefonica y Rappi",
+                                                   "Análisis y documentación de anomalías del sistema y reportes de incidentes",
+                                                   "Uso de Grafana, Splunk, Kibana, Bash, Python y SQL para diagnóstico y soporte técnico"
+                                               ],
+                                "stack":  [
+                                              "AWS",
+                                              "Azure",
+                                              "GCP",
+                                              "Docker",
+                                              "Bash",
+                                              "Python",
+                                              "Grafana",
+                                              "Splunk",
+                                              "Kibana",
+                                              "MySQL",
+                                              "PostgreSQL"
+                                          ]
+                            },
+                     "contactEmail":  "ventas@donweb.com",
+                     "status":  "sent"
+                 },
+                 {
+                     "id":  "2026-12-07-04-trinetix-l2-support",
                      "role":  "Tech Support Specialist",
                      "language":  "en",
                      "title":  "Technical Support Specialist, L2",
                      "company":  "Trinetix",
-                     "author":  "Trinetix Talent",
-                     "postedAt":  "2026-12-06",
+                     "author":  "Trinetix Recruiting",
+                     "postedAt":  "2026-12-07",
                      "location":  "Argentina (Remote)",
-                     "url":  "https://www.trinetix.com",
-                     "contactEmail":  "hello@trinetix.com",
-                     "outreachMessage":  "Hi Trinetix team, I\u0027m reaching out regarding the Technical Support Specialist (L2) role in Argentina. I bring 4+ years of experience across SaaS incident analysis, SQL diagnostics, server/database maintenance, Azure/cloud service availability, and API troubleshooting at Telefonica, TestRigor, and Rappi, along with C1 English. Attaching my tailored CV for your review.",
+                     "url":  "https://trinetix.com",
+                     "outreachMessage":  "Hi Trinetix team! I\u0027m Franco Pietrafesa, based in Buenos Aires with 4+ years of experience across Cloud Engineering, QA, and Backend Operations (Telefonica, TestRigor, Rappi). I handle incident analysis, SQL diagnostics, REST/GraphQL API troubleshooting with Postman, server/database maintenance, and observability with Grafana, Splunk, and Kibana. I\u0027d love to be considered for the Technical Support Specialist, L2 role in Argentina.",
                      "cv":  {
-                                "headline":  "Technical Support Specialist (L2) | SQL Diagnostics, Azure \u0026 Incident Management",
-                                "summary":  "Technical specialist with 4+ years of experience across SaaS operations, server and database maintenance, L2 issue reproduction, SQL data verification, and structured defect escalation in Jira.",
+                                "headline":  "Technical Support Specialist (L2) | Cloud Monitoring, SQL Diagnostics \u0026 API Troubleshooting",
+                                "summary":  "Technical specialist with 4+ years of experience across Cloud Engineering, QA, and Backend Operations for SaaS and web platforms, skilled in L2 incident triage, SQL diagnostics, API troubleshooting, and observability.",
                                 "highlights":  [
-                                                   "Configured, deployed, and maintained servers and database connections to ensure service availability at Telefonica and Rappi.",
-                                                   "Analyzed system anomalies, produced incident reports, and monitored environments using Splunk, Grafana, and Kibana.",
-                                                   "Performed SQL backend diagnostics and REST/GraphQL API troubleshooting with Postman and Jira."
+                                                   "Analyze and document system anomalies, produce incident reports, and maintain server/database connections at Telefonica",
+                                                   "Troubleshoot REST and GraphQL APIs using Postman and verify backend data with SQL (MySQL, PostgreSQL)",
+                                                   "Track and escalate technical issues in Jira using Grafana, Splunk, and Kibana telemetry"
                                                ],
                                 "stack":  [
-                                              "Jira \u0026 Confluence",
-                                              "SQL (MySQL, PostgreSQL)",
-                                              "Azure / AWS / GCP",
-                                              "Splunk / Grafana / Kibana",
-                                              "REST \u0026 GraphQL",
-                                              "Postman",
-                                              "Python",
-                                              "Bash"
-                                          ]
-                            },
-                     "status":  "sent"
-                 },
-                 {
-                     "id":  "2026-12-06-aspenview-tech-support",
-                     "role":  "Tech Support Specialist",
-                     "language":  "en",
-                     "title":  "Level 1 / Level 2 Technical Support Specialist",
-                     "company":  "AspenView Technology Partners",
-                     "author":  "AspenView Recruiting",
-                     "postedAt":  "2026-12-06",
-                     "location":  "Argentina (Remote)",
-                     "url":  "https://aspenview.com",
-                     "contactEmail":  "",
-                     "outreachMessage":  "Hi AspenView recruiting team, I\u0027m interested in your remote Technical Support Specialist opportunity in Argentina. I have 4+ years of experience troubleshooting SaaS platforms, managing Jira incident lifecycles, running SQL diagnostics, and maintaining server/database availability at Telefonica, TestRigor, and Rappi, with Advanced (C1) English for North American clients.",
-                     "cv":  {
-                                "headline":  "Technical Support Specialist | Incident Triage, APIs, SQL \u0026 Cloud Monitoring",
-                                "summary":  "Technical Support \u0026 QA Specialist with 4+ years of experience troubleshooting SaaS applications, analyzing system anomalies, running SQL verification, and managing incident lifecycles in Jira.",
-                                "highlights":  [
-                                                   "Analyzed and documented system anomalies and produced clear incident reports at Telefonica.",
-                                                   "Investigated and reproduced SaaS platform issues in Jira with structured evidence at TestRigor and Rappi.",
-                                                   "Maintained server and database connections and validated REST/GraphQL API payloads."
-                                               ],
-                                "stack":  [
+                                              "Azure",
+                                              "AWS",
+                                              "Grafana",
+                                              "Splunk",
+                                              "Kibana",
                                               "Jira",
-                                              "SQL (MySQL, PostgreSQL, SQLite)",
-                                              "Splunk / Grafana / Kibana",
+                                              "MySQL",
+                                              "PostgreSQL",
                                               "Postman",
-                                              "Python",
-                                              "Bash",
-                                              "AWS / Azure / GCP"
-                                          ]
-                            }
-                 },
-                 {
-                     "id":  "2026-12-06-mutt-data-cloud-platform",
-                     "role":  "Cloud",
-                     "language":  "en",
-                     "title":  "Cloud Platform / DevOps Engineer",
-                     "company":  "Mutt Data",
-                     "author":  "Mutt Data People",
-                     "postedAt":  "2026-12-06",
-                     "location":  "Argentina (Remote)",
-                     "url":  "https://muttdata.ai",
-                     "contactEmail":  "hi@muttdata.ai",
-                     "outreachMessage":  "Hi Mutt Data team, I\u0027m reaching out regarding your remote Cloud Platform / DevOps opportunities in Argentina. As a Cloud Engineer / QA at Telefonica and former Backend Engineer at Rappi, I have hands-on experience configuring and maintaining servers, database connections, Docker, AWS/GCP/Azure, Python, and CI/CD pipelines. Would love to connect!",
-                     "cv":  {
-                                "headline":  "Cloud Platform / DevOps Engineer | AWS, Docker, Databases \u0026 CI/CD",
-                                "summary":  "Cloud Engineer \u0026 Backend/QA Specialist with 4+ years of experience configuring, deploying, and maintaining servers, database connections, and SaaS platforms using AWS, GCP, Azure, Docker, Python, and CI/CD tools.",
-                                "highlights":  [
-                                                   "Configured, deployed, and maintained servers and database connections to ensure service availability at Telefonica.",
-                                                   "Automated software development tasks and managed server libraries at Rappi, SA.",
-                                                   "Hands-on experience with AWS, GCP, Azure, Docker, GitLab CI, Jenkins, Python, Bash, and Grafana/Splunk/Kibana."
-                                               ],
-                                "stack":  [
-                                              "AWS / GCP / Azure",
-                                              "Docker",
-                                              "Python",
-                                              "Bash",
-                                              "GitLab CI \u0026 Jenkins",
-                                              "PostgreSQL / MySQL / Redis",
-                                              "Grafana / Splunk / Kibana"
+                                              "REST API"
                                           ]
                             },
+                     "contactEmail":  "hello@trinetix.com",
                      "status":  "sent"
                  },
                  {
-                     "id":  "2026-12-06-caylent-cloud-engineer",
+                     "id":  "2026-12-07-05-atmosera-cloud-support-admin",
                      "role":  "Cloud",
                      "language":  "en",
-                     "title":  "Cloud Engineer",
-                     "company":  "Caylent",
-                     "author":  "Caylent Talent Acquisition",
-                     "postedAt":  "2026-12-06",
-                     "location":  "Argentina / LATAM (Remote)",
-                     "url":  "https://caylent.com",
-                     "contactEmail":  "talent@caylent.com",
-                     "outreachMessage":  "Hi Caylent Talent team, I\u0027m excited to apply for Cloud Engineer opportunities in LATAM/Argentina. I currently work as a Cloud Engineer / QA at Telefonica configuring and deploying servers and database connections, and previously worked as a Backend Engineer at Rappi, with experience across AWS, GCP, Azure, Docker, Python, and SQL. Attached is my tailored CV.",
+                     "title":  "Cloud Support Administrator / Cloud Infrastructure Engineer",
+                     "company":  "Atmosera",
+                     "author":  "Atmosera Talent Acquisition",
+                     "postedAt":  "2026-12-07",
+                     "location":  "Remote (Argentina / Latin America)",
+                     "url":  "https://atmosera.com",
+                     "contactEmail":  "talentacquisition@atmosera.com",
+                     "outreachMessage":  "Hello Atmosera Talent Acquisition team! I\u0027m Franco Pietrafesa, a Cloud Engineer and Technical Specialist based in Buenos Aires, Argentina. At Telefonica and Rappi I have configured, deployed, and maintained servers and database connections, automated tasks with Bash and Python, and supported release deployments across Azure, AWS, and GCP environments. I\u0027m excited to apply for the Cloud Support Administrator / Infrastructure role.",
                      "cv":  {
-                                "headline":  "Cloud Engineer | AWS, GCP, Azure, Docker \u0026 Backend Infrastructure",
-                                "summary":  "Cloud Engineer with experience configuring, deploying, and maintaining servers and database connections, combined with 4+ years in SaaS engineering, SQL verification, and release operations across AWS, GCP, and Azure.",
+                                "headline":  "Cloud Support Administrator | Azure, AWS, GCP \u0026 Server Infrastructure",
+                                "summary":  "Cloud Engineer and Technical Specialist with experience configuring, deploying, and maintaining servers, database connections, and cloud-hosted SaaS environments across Azure, AWS, and GCP.",
                                 "highlights":  [
-                                                   "Configured, deployed, and maintained servers and database connections for SaaS service availability at Telefonica.",
-                                                   "Automated backend development tasks and maintained server libraries at Rappi, SA.",
-                                                   "Proficient in AWS, GCP, Azure, Docker, Python, Bash, SQL databases, and monitoring with Grafana and Splunk."
+                                                   "Configure, deploy, and maintain servers and database connections to ensure high service availability at Telefonica",
+                                                   "Automate development tasks and manage server libraries at Rappi; support release readiness and deployments",
+                                                   "Hands-on experience with Azure, AWS, GCP, Docker, Bash, Python, and Grafana/Splunk/Kibana"
                                                ],
                                 "stack":  [
+                                              "Azure",
                                               "AWS",
                                               "GCP",
-                                              "Azure",
                                               "Docker",
-                                              "Python",
                                               "Bash",
-                                              "PostgreSQL / MySQL / MongoDB",
-                                              "GitLab CI \u0026 Jenkins"
+                                              "Python",
+                                              "PostgreSQL",
+                                              "MySQL",
+                                              "Grafana",
+                                              "Splunk"
                                           ]
                             },
                      "status":  "sent"
                  },
                  {
-                     "id":  "2026-12-06-fluent-trade-devops",
+                     "id":  "2026-12-07-06-makai-labs-azure-cloud-engineer",
+                     "role":  "Cloud",
+                     "language":  "en",
+                     "title":  "Senior Azure Platform / DevOps Engineer",
+                     "company":  "Makai Labs",
+                     "author":  "Quincy Evans (Director of Talent Acquisition)",
+                     "postedAt":  "2026-12-07",
+                     "location":  "Remote (Argentina, Peru, LATAM)",
+                     "url":  "https://makailabs.ai",
+                     "outreachMessage":  "Hi Makai Labs team! I\u0027m Franco Pietrafesa, a Cloud Engineer based in Buenos Aires with experience configuring and maintaining servers, PostgreSQL/Redis/MySQL databases, Python and Bash automation, Docker, and CI/CD pipelines across Azure, AWS, and GCP. I\u0027d love to connect regarding your Azure Platform / Cloud opportunities in LATAM.",
+                     "cv":  {
+                                "headline":  "Cloud \u0026 Platform Engineer | Azure, Python, PostgreSQL, Redis \u0026 CI/CD",
+                                "summary":  "Cloud Engineer and Software/QA Specialist with experience deploying and maintaining cloud infrastructure, servers, and databases (PostgreSQL, Redis, MySQL) across Azure, AWS, and GCP with Python, Bash, and CI/CD.",
+                                "highlights":  [
+                                                   "Configure, deploy, and maintain servers and database connections at Telefonica and Rappi",
+                                                   "Work with Azure, AWS, GCP, Docker, GitLab CI, Jenkins, Python, and Bash",
+                                                   "Experience with PostgreSQL, Redis, MySQL, MongoDB, and observability tools (Grafana, Splunk, Kibana)"
+                                               ],
+                                "stack":  [
+                                              "Azure",
+                                              "Python",
+                                              "PostgreSQL",
+                                              "Redis",
+                                              "Docker",
+                                              "GitLab CI",
+                                              "Jenkins",
+                                              "Bash",
+                                              "Grafana"
+                                          ]
+                            },
+                     "contactEmail":  "info@makailabs.ai",
+                     "status":  "sent"
+                 },
+                 {
+                     "id":  "2026-12-07-07-fluent-trade-devops-engineer",
                      "role":  "DevOps",
                      "language":  "en",
                      "title":  "DevOps Engineer",
                      "company":  "Fluent Trade Technologies",
-                     "author":  "Fluent Trade Technologies",
-                     "postedAt":  "2026-12-06",
-                     "location":  "Argentina (Remote)",
+                     "author":  "Fluent Trade Technologies Recruiting",
+                     "postedAt":  "2026-12-07",
+                     "location":  "Argentina (Remote, US East Coast hours)",
                      "url":  "https://www.fluenttech.net",
-                     "contactEmail":  "info@fluenttech.net",
-                     "outreachMessage":  "Hi Fluent Trade Technologies team, I noticed your remote DevOps Engineer opening in Argentina. With hands-on experience in server configuration and deployment at Telefonica, backend task automation at Rappi, and a stack covering Docker, Jenkins, GitLab CI, Python, Bash, and Grafana/Splunk monitoring, I\u0027d love to be considered for the role.",
+                     "outreachMessage":  "Hi Fluent Trade Technologies team! I\u0027m Franco Pietrafesa, a Buenos Aires-based Cloud \u0026 DevOps-oriented Engineer (Telefonica, Rappi) with hands-on experience in Docker, Jenkins, GitLab CI, Python, Bash, MySQL, and server/database deployment and maintenance. Your Argentina-remote DevOps Engineer role aligns closely with my background—I\u0027d love to share my CV and connect.",
                      "cv":  {
-                                "headline":  "DevOps Engineer | Server Automation, Docker, Jenkins, Python \u0026 Cloud",
-                                "summary":  "Cloud \u0026 DevOps-oriented Engineer with hands-on experience in server configuration, deployment support, database connectivity, task automation, and release validation using Docker, Jenkins, GitLab CI, Python, and Bash.",
+                                "headline":  "DevOps Engineer | Docker, Jenkins, Python, MySQL \u0026 Server Operations",
+                                "summary":  "Cloud \u0026 DevOps-oriented Engineer with hands-on experience in server configuration, deployment, CI/CD pipelines (Jenkins, GitLab CI), Docker, Python, Bash, and relational databases (MySQL, PostgreSQL).",
                                 "highlights":  [
-                                                   "Configured, deployed, and maintained servers and database connections to ensure service availability at Telefonica.",
-                                                   "Automated software development tasks and managed server libraries at Rappi, SA.",
-                                                   "Supported release readiness, regression validation, and incident reporting using Grafana, Splunk, and Kibana."
+                                                   "Configure, deploy, and maintain servers and database connections to ensure service availability at Telefonica",
+                                                   "Automated software development tasks and managed server libraries at Rappi",
+                                                   "Hands-on stack with Docker, Jenkins, GitLab CI, Python, Bash, MySQL, and Grafana/Splunk/Kibana"
                                                ],
                                 "stack":  [
                                               "Docker",
@@ -228,557 +239,327 @@
                                               "GitLab CI",
                                               "Python",
                                               "Bash",
-                                              "AWS / Azure / GCP",
-                                              "Grafana / Splunk / Kibana"
+                                              "MySQL",
+                                              "PostgreSQL",
+                                              "AWS",
+                                              "Grafana"
                                           ]
                             },
+                     "contactEmail":  "info@fluenttech.net",
                      "status":  "sent"
                  },
                  {
-                     "id":  "2026-12-06-coderio-senior-devops-aws",
+                     "id":  "2026-12-07-08-hirelago-devops-cloud-engineer",
                      "role":  "DevOps",
                      "language":  "en",
-                     "title":  "Senior DevOps Engineer - AWS",
-                     "company":  "Coderio",
-                     "author":  "Coderio Talent",
-                     "postedAt":  "2026-12-06",
-                     "location":  "Argentina / LATAM (Remote)",
-                     "url":  "https://coderio.com",
-                     "contactEmail":  "hello@coderio.com",
-                     "outreachMessage":  "Hi Coderio team, I\u0027m reaching out regarding your Senior DevOps Engineer - AWS search for Argentina/LATAM. At Telefonica and Rappi I\u0027ve configured, deployed, and maintained servers and database connections, automated development tasks, and supported release readiness with AWS, Docker, GitLab CI, Jenkins, Python, and Grafana/Splunk. Sharing my tailored CV!",
+                     "title":  "DevOps \u0026 Cloud Engineer",
+                     "company":  "HireLago",
+                     "author":  "HireLago Talent Marketplace",
+                     "postedAt":  "2026-12-07",
+                     "location":  "Remote (Argentina / LATAM)",
+                     "url":  "https://apply.workable.com/hirelago/j/A518B98336/",
+                     "contactEmail":  "",
+                     "outreachMessage":  "Hi HireLago team! I\u0027m Franco Pietrafesa, a Buenos Aires-based Cloud Engineer and Backend/QA Specialist with 4+ years of experience across Telefonica, TestRigor, and Rappi. I\u0027ve worked with AWS, Azure, GCP, Docker, GitLab CI, Jenkins, Python, Bash, PostgreSQL, and Grafana/Splunk/Kibana, and I\u0027ve applied to your DevOps \u0026 Cloud Engineer pool.",
                      "cv":  {
-                                "headline":  "Senior DevOps Engineer — AWS | Cloud Infrastructure, Docker, CI/CD \u0026 Monitoring",
-                                "summary":  "Cloud Engineer \u0026 Backend/QA Specialist with 4+ years of experience supporting SaaS infrastructure, server deployments, database connectivity, and release readiness across AWS, Docker, GitLab CI, Jenkins, and Python.",
+                                "headline":  "DevOps \u0026 Cloud Engineer | AWS, Azure, GCP, Docker, GitLab CI \u0026 Jenkins",
+                                "summary":  "Cloud and DevOps-focused Engineer with 4+ years of experience across Cloud Engineering, Backend Operations, and QA in SaaS environments, working with AWS, Azure, GCP, Docker, CI/CD, and observability tools.",
                                 "highlights":  [
-                                                   "Configured, deployed, and maintained servers and database connections to ensure service availability at Telefonica.",
-                                                   "Automated software development tasks and managed server libraries at Rappi, SA.",
-                                                   "Experienced with AWS, Docker, GitLab CI, Jenkins, Python, Bash, PostgreSQL/MySQL, and Grafana/Splunk/Kibana."
+                                                   "Configure, deploy, and maintain servers and database connections to ensure service availability at Telefonica",
+                                                   "Support release readiness, regression verification, and incident reporting across SaaS platforms",
+                                                   "Experience with AWS, Azure, GCP, Docker, GitLab CI, Jenkins, Python, Bash, and PostgreSQL/Redis"
                                                ],
                                 "stack":  [
                                               "AWS",
+                                              "Azure",
+                                              "GCP",
                                               "Docker",
-                                              "GitLab CI \u0026 Jenkins",
+                                              "GitLab CI",
+                                              "Jenkins",
                                               "Python",
                                               "Bash",
-                                              "PostgreSQL / MySQL / Redis",
-                                              "Grafana / Splunk / Kibana"
+                                              "PostgreSQL",
+                                              "Grafana"
                                           ]
-                            },
-                     "status":  "sent"
+                            }
                  },
                  {
-                     "id":  "2026-12-06-ryz-labs-qa-engineer",
+                     "id":  "2026-12-07-09-upgrade-qa-automation",
                      "role":  "QA",
                      "language":  "en",
-                     "title":  "QA Manual / QA Engineer",
-                     "company":  "Ryz Labs",
-                     "author":  "Ryz Labs Talent",
-                     "postedAt":  "2026-12-06",
-                     "location":  "Argentina (Remote)",
-                     "url":  "https://ryzlabs.com",
-                     "contactEmail":  "info@ryzlabs.com",
-                     "outreachMessage":  "Hi Ryz Labs team, I noticed your remote QA opportunities in Argentina. With 4+ years of manual, exploratory, and regression testing across SaaS platforms, REST \u0026 GraphQL API validation with Postman, SQL backend verification, and Jira defect tracking at Telefonica, TestRigor, and Rappi (plus C1 English), I\u0027d love to connect and share my tailored CV.",
+                     "title":  "Senior QA Automation Engineer (HELOC - LATAM)",
+                     "company":  "Upgrade",
+                     "author":  "Upgrade Recruiting",
+                     "postedAt":  "2026-12-07",
+                     "location":  "Remote (Argentina \u0026 Brazil)",
+                     "url":  "https://boards.greenhouse.io/upgrade",
+                     "outreachMessage":  "Hi Upgrade Recruiting team! I\u0027m Franco Pietrafesa, a Buenos Aires-based QA Engineer with 4+ years of experience in manual and automated testing of SaaS platforms (Telefonica, TestRigor, Rappi, NewFold Digital). I work with Playwright, Cypress, Selenium, TestRigor, REST \u0026 GraphQL APIs with Postman, and CI/CD via GitLab CI and Jenkins. I\u0027d love to be considered for your Senior QA Automation Engineer (HELOC - LATAM) role.",
                      "cv":  {
-                                "headline":  "QA Manual / QA Engineer | SaaS, Web \u0026 API Testing (REST \u0026 GraphQL)",
-                                "summary":  "QA Engineer with 4+ years of experience performing manual, exploratory, functional, regression, and end-to-end testing across SaaS and web platforms, with strong expertise in REST and GraphQL API validation using Postman, SQL backend verification, and Jira defect lifecycle management.",
+                                "headline":  "Senior QA Automation \u0026 Manual QA Engineer | Playwright, Cypress, Selenium, REST \u0026 GraphQL",
+                                "summary":  "QA Engineer with 4+ years of experience in manual and automated testing of SaaS and web-based applications, API validation (REST and GraphQL), end-to-end testing, and release validation in Agile/Scrum teams.",
                                 "highlights":  [
-                                                   "4+ years of manual, exploratory, smoke, and regression testing across SaaS products at Telefonica, TestRigor, NewFold Digital, and Rappi.",
-                                                   "Validated REST and GraphQL APIs (queries, mutations, payloads, error handling) using Postman and SQL for backend verification.",
-                                                   "Managed full defect lifecycles in Jira and collaborated in Agile/Scrum sprint planning and release readiness."
+                                                   "Execute functional, regression, smoke, exploratory, and end-to-end testing across SaaS products at Telefonica and TestRigor",
+                                                   "Validate REST and GraphQL APIs (queries, mutations, payloads, error handling) using Postman and SoapUI",
+                                                   "Hands-on with Playwright, Cypress, Selenium, TestRigor, GitLab CI, Jenkins, and Jira"
                                                ],
                                 "stack":  [
-                                              "Manual \u0026 Exploratory Testing",
-                                              "REST \u0026 GraphQL APIs",
-                                              "Postman",
-                                              "Jira",
-                                              "SQL (MySQL, PostgreSQL)",
                                               "Playwright",
                                               "Cypress",
-                                              "Selenium"
+                                              "Selenium",
+                                              "TestRigor",
+                                              "Postman",
+                                              "GraphQL",
+                                              "REST API",
+                                              "GitLab CI",
+                                              "Jenkins",
+                                              "Jira"
                                           ]
                             },
+                     "contactEmail":  "alex@upgradedpoints.com",
                      "status":  "sent"
                  },
                  {
-                     "id":  "2026-12-06-interinnova-qa-analyst",
+                     "id":  "2026-12-07-10-in-all-media-qa-analyst",
                      "role":  "QA",
                      "language":  "en",
-                     "title":  "QA Analyst (Semisenior)",
-                     "company":  "Interinnova",
-                     "author":  "Interinnova Talent",
-                     "postedAt":  "2026-12-06",
-                     "location":  "Argentina (Hybrid / Remote)",
-                     "url":  "https://interinnova.com",
-                     "contactEmail":  "hello@interinnova.com",
-                     "outreachMessage":  "Hi Interinnova team, I\u0027m reaching out regarding your QA Analyst (Semisenior) opening in Argentina. I bring 4+ years of functional, regression, and end-to-end testing across web and SaaS apps, REST \u0026 GraphQL API testing with Postman, SQL verification, and Playwright/Cypress experience at Telefonica, TestRigor, and Rappi. Attached is my tailored CV!",
+                     "title":  "Business / QA Analyst",
+                     "company":  "In All Media Inc",
+                     "author":  "In All Media Talent Acquisition",
+                     "postedAt":  "2026-12-07",
+                     "location":  "Remote (Argentina, Costa Rica, Mexico, Colombia, Brazil)",
+                     "url":  "https://breezy.hr",
+                     "contactEmail":  "recruiting@inallmedia.com",
+                     "outreachMessage":  "Hi In All Media Recruiting team! I\u0027m Franco Pietrafesa, a Buenos Aires-based Business Analyst and QA Engineer with 4+ years of experience across Telefonica, TestRigor, Rappi, and NewFold Digital. I analyze user stories and acceptance criteria, design test scenarios, validate REST \u0026 GraphQL APIs, and collaborate across Agile/Scrum teams. I\u0027d love to apply for your Business / QA Analyst role in LATAM.",
                      "cv":  {
-                                "headline":  "QA Analyst (Semisenior) | Web, API \u0026 Backend Testing",
-                                "summary":  "QA Analyst with 4+ years of experience in functional, regression, and end-to-end testing for web and SaaS applications, specializing in REST and GraphQL API validation with Postman, SQL data verification, and Agile/Scrum collaboration.",
+                                "headline":  "Business / QA Analyst | Agile/Scrum, User Stories, Manual \u0026 API Testing (REST \u0026 GraphQL)",
+                                "summary":  "QA Engineer and Business Analyst with 4+ years of experience in SaaS and web-based applications, bridging user stories and acceptance criteria with end-to-end quality assurance in Agile/Scrum teams.",
                                 "highlights":  [
-                                                   "Executed functional, regression, smoke, and end-to-end testing across UI, APIs, and backend logic at Telefonica, TestRigor, NewFold Digital, and Rappi.",
-                                                   "Validated REST and GraphQL APIs using Postman and verified backend data integrity with SQL.",
-                                                   "Collaborated with developers and product managers in Agile/Scrum sprints using Jira, GitLab CI, and Jenkins."
+                                                   "Analyze user stories and acceptance criteria to create effective test scenarios at Telefonica",
+                                                   "Perform manual and automated QA activities and collaborate with developers, PMs, and designers at TestRigor and Rappi",
+                                                   "Validate REST and GraphQL APIs with Postman and verify backend data using SQL"
                                                ],
                                 "stack":  [
-                                              "Functional \u0026 Regression Testing",
-                                              "REST \u0026 GraphQL",
+                                              "Jira",
+                                              "Confluence",
+                                              "Xray",
                                               "Postman",
-                                              "SQL (MySQL, PostgreSQL)",
+                                              "GraphQL",
+                                              "REST API",
                                               "Playwright",
                                               "Cypress",
-                                              "Jira",
-                                              "GitLab CI \u0026 Jenkins"
+                                              "MySQL",
+                                              "PostgreSQL"
                                           ]
                             },
                      "status":  "sent"
                  },
                  {
-                     "id":  "2026-12-06-sumsub-tech-support-l2",
+                     "id":  "2026-12-07-11-sumsub-l2-support",
                      "role":  "Tech Support Specialist",
                      "language":  "en",
-                     "title":  "Technical Support Engineer (L2)",
+                     "title":  "Technical Support Engineer, L2",
                      "company":  "Sumsub",
-                     "author":  "Sumsub Careers",
-                     "postedAt":  "2026-12-06",
-                     "location":  "LATAM / Argentina (Remote)",
+                     "author":  "Sumsub Recruiting",
+                     "postedAt":  "2026-12-07",
+                     "location":  "Remote (Argentina / Latin America)",
                      "url":  "https://sumsub.com/careers/",
                      "contactEmail":  "",
-                     "outreachMessage":  "Hi Sumsub Talent team, I\u0027m applying for the remote L2 Technical Support Engineer role in LATAM. I have 4+ years of experience troubleshooting B2B SaaS platforms, validating REST \u0026 GraphQL APIs with Postman, running SQL diagnostics, analyzing anomalies with Grafana/Splunk/Kibana, and managing escalations in Jira—with native Spanish and C1 English.",
+                     "outreachMessage":  "Hi Sumsub Recruiting team! I\u0027m Franco Pietrafesa, a Buenos Aires-based Cloud \u0026 QA Engineer with 4+ years of experience troubleshooting SaaS platforms, REST and GraphQL APIs via Postman, SQL databases (MySQL, PostgreSQL), and system anomalies using Grafana, Splunk, and Kibana. Native Spanish and C1 English—I\u0027d love to contribute to your Technical Support Engineer, L2 role in LATAM.",
                      "cv":  {
-                                "headline":  "Technical Support Engineer (L2) | B2B SaaS, APIs, SQL \u0026 Observability",
-                                "summary":  "Technical Support \u0026 QA Specialist with 4+ years of experience troubleshooting B2B SaaS platforms, validating REST and GraphQL APIs, running SQL diagnostics, analyzing system anomalies with Grafana/Splunk/Kibana, and managing structured defect escalations in Jira.",
+                                "headline":  "Technical Support Engineer (L2) | API Troubleshooting (REST \u0026 GraphQL), SQL \u0026 Cloud Monitoring",
+                                "summary":  "Technical Support and QA Engineer with 4+ years of experience troubleshooting SaaS and web platforms, investigating REST and GraphQL APIs, executing SQL diagnostics, and analyzing system anomalies.",
                                 "highlights":  [
-                                                   "Configured, deployed, and maintained servers and database connections and produced incident reports at Telefonica.",
-                                                   "Reproduced SaaS platform defects and validated REST/GraphQL API payloads with Postman and Jira at TestRigor and Rappi.",
-                                                   "Monitored environments and investigated anomalies using Grafana, Splunk, Kibana, and SQL diagnostics."
+                                                   "Analyze and document system anomalies, produce incident reports, and maintain server/database connections at Telefonica",
+                                                   "Validate and troubleshoot REST and GraphQL APIs using Postman and verify backend data with SQL",
+                                                   "Track and resolve escalated technical issues in Jira using Grafana, Splunk, and Kibana"
                                                ],
                                 "stack":  [
-                                              "Grafana / Splunk / Kibana",
-                                              "REST \u0026 GraphQL",
                                               "Postman",
-                                              "SQL (MySQL, PostgreSQL, Redis)",
-                                              "Jira \u0026 Confluence",
-                                              "JavaScript / NodeJs-NestJs",
+                                              "REST API",
+                                              "GraphQL",
+                                              "MySQL",
+                                              "PostgreSQL",
                                               "Python",
-                                              "AWS / Azure / GCP"
+                                              "Bash",
+                                              "Grafana",
+                                              "Splunk",
+                                              "Jira"
                                           ]
                             }
                  },
                  {
-                     "id":  "2026-12-06-donweb-soporte-tecnico-cloud",
+                     "id":  "2026-12-07-12-aspenview-l2-support",
                      "role":  "Tech Support Specialist",
-                     "language":  "es",
-                     "title":  "Soporte Técnico Cloud",
-                     "company":  "DonWeb",
-                     "author":  "DonWeb RRHH",
-                     "postedAt":  "2026-12-06",
-                     "location":  "Argentina (Remoto)",
-                     "url":  "https://donweb.com",
-                     "contactEmail":  "resumes@donweb.zohorecruitmail.com",
-                     "outreachMessage":  "Hola equipo de RRHH de DonWeb, me postulo para sus búsquedas de Soporte Técnico Cloud remoto en Argentina. Cuento con más de 4 años de experiencia en configuración, despliegue y mantenimiento de servidores y bases de datos (Telefonica y Rappi), análisis de anomalías y monitoreo con Grafana/Splunk/Kibana, y testing en plataformas WordPress (NewFold Digital). Les adjunto mi CV adaptado.",
+                     "language":  "en",
+                     "title":  "Level 2 Technical Support Specialist",
+                     "company":  "AspenView Technology Partners",
+                     "author":  "AspenView Technology Partners Recruiting",
+                     "postedAt":  "2026-12-07",
+                     "location":  "Argentina (Remote)",
+                     "url":  "https://www.remoterocketship.com",
+                     "outreachMessage":  "Hi AspenView Technology Partners team! I\u0027m Franco Pietrafesa, based in Buenos Aires with 4+ years of experience across Cloud Engineering, QA, and Backend Operations (Telefonica, TestRigor, Rappi). I handle L2 incident analysis, SQL diagnostics, Python and Bash scripting, server/database maintenance, and Jira escalations. I\u0027d love to be considered for your Argentina-remote Level 2 Technical Support Specialist role.",
                      "cv":  {
-                                "headline":  "Soporte Técnico Cloud | Servidores, Bases de Datos, Redes y Monitoreo",
-                                "summary":  "Especialista en Cloud, Servidores y Soporte Técnico / QA con más de 4 años de experiencia configurando, desplegando y manteniendo servidores y conexiones a bases de datos, analizando anomalías de sistemas, elaborando reportes de incidentes y monitoreando plataformas SaaS y web con Grafana, Splunk y Kibana.",
+                                "headline":  "Level 2 Technical Support Specialist | SQL, Python, Server Operations \u0026 Incident Analysis",
+                                "summary":  "Technical Support Specialist and Cloud/QA Engineer with 4+ years of experience resolving escalated technical issues across SaaS and backend systems using SQL, Python, Bash, and observability tooling.",
                                 "highlights":  [
-                                                   "Configuración, despliegue y mantenimiento de servidores y conexiones a bases de datos para garantizar disponibilidad en Telefonica y Rappi.",
-                                                   "Análisis y documentación de anomalías, reportes de incidentes y monitoreo con Grafana, Splunk y Kibana.",
-                                                   "Experiencia previa en plataformas CMS WordPress en NewFold Digital y validación SQL/APIs con Postman y Jira."
+                                                   "Configure, deploy, and maintain servers and database connections and produce incident reports at Telefonica",
+                                                   "Utilized SQL for data validation and automated backend tasks at Rappi",
+                                                   "Investigate and document issues in Jira with Grafana, Splunk, and Kibana"
                                                ],
                                 "stack":  [
-                                              "AWS / Azure / GCP",
-                                              "Docker",
-                                              "MySQL / PostgreSQL / Redis",
-                                              "Grafana / Splunk / Kibana",
-                                              "WordPress (CMS)",
-                                              "Bash \u0026 Python",
+                                              "MySQL",
+                                              "PostgreSQL",
+                                              "Python",
+                                              "Bash",
                                               "Jira",
-                                              "REST \u0026 GraphQL"
+                                              "Grafana",
+                                              "Splunk",
+                                              "Kibana",
+                                              "AWS",
+                                              "Docker"
                                           ]
                             },
+                     "contactEmail":  "firebase-adminsdk-ptm37@remote-rocket.iam.gserviceaccount.com",
                      "status":  "sent"
                  },
                  {
-                     "id":  "2026-12-06-ciandt-cloud-engineer",
+                     "id":  "2026-12-07-13-whitestack-cloud-integration",
                      "role":  "Cloud",
                      "language":  "en",
-                     "title":  "Cloud Engineer",
-                     "company":  "CI\u0026T",
-                     "author":  "CI\u0026T Talent Acquisition",
-                     "postedAt":  "2026-12-06",
-                     "location":  "Argentina / LATAM (Remote)",
-                     "url":  "https://ciandt.com",
-                     "contactEmail":  "attractingtalk@ciandt.com",
-                     "outreachMessage":  "Hi CI\u0026T Talent team, I\u0027m reaching out regarding Cloud Engineer opportunities in Argentina/LATAM. At Telefonica and Rappi I\u0027ve configured, deployed, and maintained servers and database connections, automated backend tasks, and supported release readiness across AWS, GCP, Azure, Docker, GitLab CI, Jenkins, and Python. Attaching my tailored CV!",
+                     "title":  "Cloud Integration Engineer",
+                     "company":  "Whitestack",
+                     "author":  "Whitestack Talent Acquisition",
+                     "postedAt":  "2026-12-07",
+                     "location":  "Argentina (Remote)",
+                     "url":  "https://www.whitestack.com",
+                     "outreachMessage":  "Hi Whitestack team! I\u0027m Franco Pietrafesa, a Cloud Engineer based in Buenos Aires (Telefonica, Rappi) with experience configuring, deploying, and maintaining servers and database connections, automating tasks with Python and Bash, and working with Docker, AWS, Azure, GCP, and CI/CD pipelines. I\u0027d love to connect regarding your Argentina-remote Cloud Integration Engineer role.",
                      "cv":  {
-                                "headline":  "Cloud Engineer | AWS, GCP, Azure, Docker \u0026 Backend Infrastructure",
-                                "summary":  "Cloud Engineer with hands-on experience configuring, deploying, and maintaining servers and database connections, backed by 4+ years across SaaS engineering, backend automation, CI/CD pipelines, and observability across AWS, GCP, and Azure.",
+                                "headline":  "Cloud Integration Engineer | Server \u0026 Database Deployment, Docker, Cloud (AWS, Azure, GCP) \u0026 Automation",
+                                "summary":  "Cloud Engineer and Backend/QA Specialist with experience configuring, deploying, and maintaining servers and database connections, working with Docker, Python, Bash, AWS, Azure, GCP, and CI/CD.",
                                 "highlights":  [
-                                                   "Configured, deployed, and maintained servers and database connections to ensure service availability at Telefonica.",
-                                                   "Automated software development tasks and managed server libraries at Rappi, SA.",
-                                                   "Hands-on experience with AWS, GCP, Azure, Docker, GitLab CI, Jenkins, Python, Bash, and Grafana/Splunk/Kibana."
+                                                   "Configure, deploy, and maintain servers and database connections to ensure service availability at Telefonica",
+                                                   "Automated software development tasks and managed server libraries at Rappi",
+                                                   "Hands-on with Docker, Python, Bash, GitLab CI, Jenkins, AWS, Azure, and GCP"
                                                ],
                                 "stack":  [
-                                              "AWS",
-                                              "GCP",
-                                              "Azure",
                                               "Docker",
-                                              "GitLab CI \u0026 Jenkins",
+                                              "AWS",
+                                              "Azure",
+                                              "GCP",
                                               "Python",
                                               "Bash",
-                                              "PostgreSQL / MySQL / Redis"
+                                              "GitLab CI",
+                                              "Jenkins",
+                                              "PostgreSQL",
+                                              "Grafana"
                                           ]
                             },
+                     "contactEmail":  "sean@whitestackle.com",
                      "status":  "sent"
                  },
                  {
-                     "id":  "2026-12-06-wizeline-cloud-sre",
+                     "id":  "2026-12-07-14-mutt-data-cloud-platform",
                      "role":  "Cloud",
                      "language":  "en",
-                     "title":  "Cloud / Site Reliability Engineer",
-                     "company":  "Wizeline",
-                     "author":  "Wizeline Talent",
-                     "postedAt":  "2026-12-06",
-                     "location":  "Argentina / LATAM (Remote)",
-                     "url":  "https://www.wizeline.ai/careers",
-                     "outreachMessage":  "Hi Wizeline Talent team, I\u0027m excited to apply for Cloud / SRE Engineer roles in Argentina/LATAM. With hands-on experience configuring and deploying servers and database connections at Telefonica, backend automation at Rappi, and a stack covering AWS, GCP, Docker, Jenkins, Python, and Grafana/Splunk, I\u0027d love to connect.",
+                     "title":  "Senior Cloud Platform Engineer (AWS \u0026 Kubernetes)",
+                     "company":  "Mutt Data",
+                     "author":  "Mutt Data Talent Team",
+                     "postedAt":  "2026-12-07",
+                     "location":  "Argentina (Remote)",
+                     "url":  "https://muttdata.ai",
+                     "outreachMessage":  "Hi Mutt Data team! I\u0027m Franco Pietrafesa, a Buenos Aires-based Cloud Engineer (Telefonica, Rappi) with hands-on experience configuring and maintaining servers, PostgreSQL/MySQL/MongoDB/Redis databases, Docker, Python, Bash, and CI/CD pipelines across AWS, Azure, and GCP. I\u0027d love to share my CV and connect regarding your Cloud Platform Engineering team in Argentina.",
                      "cv":  {
-                                "headline":  "Cloud / Site Reliability Engineer | AWS, GCP, Docker, Python \u0026 Observability",
-                                "summary":  "Cloud \u0026 Reliability-focused Engineer with 4+ years of experience configuring and maintaining servers and database connections, automating backend tasks, supporting release readiness, and monitoring SaaS systems across AWS, GCP, Docker, Python, and Grafana/Splunk/Kibana.",
+                                "headline":  "Cloud Platform Engineer | AWS, Azure, GCP, Docker, Python \u0026 CI/CD",
+                                "summary":  "Cloud Engineer with experience configuring, deploying, and maintaining servers, database connections, and cloud-based services across AWS, Azure, and GCP with Docker, Python, Bash, and CI/CD.",
                                 "highlights":  [
-                                                   "Configured, deployed, and maintained servers and database connections to ensure service availability at Telefonica.",
-                                                   "Automated software development tasks and managed server libraries at Rappi, SA.",
-                                                   "Experienced in incident reporting, release readiness, and observability with Grafana, Splunk, Kibana, Jenkins, and Python."
+                                                   "Configure, deploy, and maintain servers and database connections at Telefonica and Rappi",
+                                                   "Support release readiness, regression verification, and smooth deployments",
+                                                   "Work with AWS, Azure, GCP, Docker, GitLab CI, Jenkins, Python, Bash, and PostgreSQL"
                                                ],
                                 "stack":  [
                                               "AWS",
+                                              "Azure",
                                               "GCP",
                                               "Docker",
-                                              "Jenkins \u0026 GitLab CI",
                                               "Python",
                                               "Bash",
-                                              "Grafana / Splunk / Kibana",
-                                              "PostgreSQL / MySQL / MongoDB"
+                                              "GitLab CI",
+                                              "Jenkins",
+                                              "PostgreSQL",
+                                              "Redis"
                                           ]
                             },
-                     "contactEmail":  "contact@wizeline.ai"
+                     "contactEmail":  "hi@himalayas.app",
+                     "status":  "sent"
                  },
                  {
-                     "id":  "2026-12-06-skydropx-devops-engineer",
-                     "role":  "DevOps",
-                     "language":  "en",
-                     "title":  "DevOps Engineer",
-                     "company":  "Skydropx LATAM",
-                     "author":  "Skydropx LATAM Talent",
-                     "postedAt":  "2026-12-06",
-                     "location":  "Argentina / LATAM (Remote)",
-                     "url":  "https://www.skydropx.com",
-                     "contactEmail":  "",
-                     "outreachMessage":  "Hi Skydropx LATAM team, I noticed your remote DevOps Engineer opening for Argentina/LATAM. With 4+ years across cloud infrastructure and SaaS engineering at Telefonica and Rappi—configuring servers and databases, automating tasks, and working with GCP, AWS, Docker, Python, Bash, and Grafana/Splunk—I\u0027d love to be considered.",
-                     "cv":  {
-                                "headline":  "DevOps Engineer | GCP, AWS, Docker, Python, CI/CD \u0026 Incident Management",
-                                "summary":  "Cloud \u0026 DevOps-oriented Engineer with 4+ years of experience in server configuration, deployment support, database connectivity, task automation, and incident analysis using GCP, AWS, Docker, GitLab CI, Jenkins, Python, Bash, and Grafana/Splunk/Kibana.",
-                                "highlights":  [
-                                                   "Configured, deployed, and maintained servers and database connections to ensure service availability at Telefonica.",
-                                                   "Automated software development tasks and managed server libraries at Rappi, SA.",
-                                                   "Analyzed system anomalies, produced incident reports, and supported release readiness with Grafana, Splunk, and Kibana."
-                                               ],
-                                "stack":  [
-                                              "GCP",
-                                              "AWS",
-                                              "Docker",
-                                              "Python",
-                                              "Bash",
-                                              "GitLab CI \u0026 Jenkins",
-                                              "PostgreSQL / MySQL / Redis",
-                                              "Grafana / Splunk / Kibana"
-                                          ]
-                            }
-                 },
-                 {
-                     "id":  "2026-12-06-jalasoft-devops-engineer",
-                     "role":  "DevOps",
-                     "language":  "en",
-                     "title":  "DevOps Engineer",
-                     "company":  "Jalasoft",
-                     "author":  "Jalasoft Recruiting",
-                     "postedAt":  "2026-12-06",
-                     "location":  "Argentina / LATAM (Remote)",
-                     "url":  "https://www.jalasoft.com/",
-                     "contactEmail":  "",
-                     "outreachMessage":  "Hi Jalasoft Recruiting team, I\u0027m reaching out regarding your remote DevOps Engineer opportunities in Argentina/LATAM. At Telefonica and Rappi I\u0027ve configured and deployed servers and database connections, automated development tasks, and supported CI/CD release readiness using Azure, AWS, Docker, GitLab CI, Jenkins, Bash, and Python.",
-                     "cv":  {
-                                "headline":  "DevOps Engineer | Azure, AWS, Docker, CI/CD \u0026 Scripting",
-                                "summary":  "Cloud \u0026 DevOps Engineer with hands-on experience configuring and deploying servers, maintaining database connections, automating development tasks, and supporting CI/CD release pipelines across Azure, AWS, Docker, GitLab CI, Jenkins, Python, and Bash.",
-                                "highlights":  [
-                                                   "Configured, deployed, and maintained servers and database connections to ensure service availability at Telefonica.",
-                                                   "Automated software development tasks and managed server libraries at Rappi, SA.",
-                                                   "Supported release readiness, regression validation, and incident reporting using GitLab CI, Jenkins, Grafana, and Splunk."
-                                               ],
-                                "stack":  [
-                                              "Azure",
-                                              "AWS",
-                                              "Docker",
-                                              "GitLab CI \u0026 Jenkins",
-                                              "Bash",
-                                              "Python",
-                                              "PostgreSQL / MySQL / Redis",
-                                              "Grafana / Splunk / Kibana"
-                                          ]
-                            }
-                 },
-                 {
-                     "id":  "2026-12-06-coderoad-qa-manual",
-                     "role":  "QA",
-                     "language":  "en",
-                     "title":  "Senior QA Manual Engineer",
-                     "company":  "CodeRoad",
-                     "author":  "CodeRoad Talent Acquisition",
-                     "postedAt":  "2026-12-06",
-                     "location":  "LATAM (Remote)",
-                     "url":  "https://www.coderoad.com",
-                     "contactEmail":  "hr-talent-acquisition@coderoad.com",
-                     "outreachMessage":  "Hi CodeRoad Talent team, I noticed your remote Senior QA Manual Engineer opening for LATAM. With 4+ years of manual, exploratory, functional, and regression testing across SaaS platforms, REST \u0026 GraphQL API validation with Postman, SQL backend verification, and Jira defect tracking at Telefonica, TestRigor, and Rappi (plus C1 English), I would love to connect and share my tailored CV.",
-                     "cv":  {
-                                "headline":  "Senior QA Manual Engineer | SaaS, Web \u0026 API Testing (REST \u0026 GraphQL)",
-                                "summary":  "Senior Manual QA Engineer with 4+ years of experience performing manual, exploratory, functional, regression, and end-to-end testing across SaaS and web platforms, with strong expertise in REST and GraphQL API validation using Postman, SQL backend verification, and Jira defect lifecycle management.",
-                                "highlights":  [
-                                                   "4+ years of manual, exploratory, smoke, and regression testing across SaaS products at Telefonica, TestRigor, NewFold Digital, and Rappi.",
-                                                   "Validated REST and GraphQL APIs (queries, mutations, payloads, error handling) using Postman and SQL for backend verification.",
-                                                   "Managed full defect lifecycles in Jira and collaborated in Agile/Scrum sprint planning and release readiness."
-                                               ],
-                                "stack":  [
-                                              "Manual \u0026 Exploratory Testing",
-                                              "REST \u0026 GraphQL APIs",
-                                              "Postman",
-                                              "Jira",
-                                              "SQL (MySQL, PostgreSQL)",
-                                              "Playwright",
-                                              "Cypress",
-                                              "Selenium"
-                                          ]
-                            }
-                 },
-                 {
-                     "id":  "2026-12-06-brightscout-qa-analyst",
-                     "role":  "QA",
-                     "language":  "en",
-                     "title":  "QA Analyst",
-                     "company":  "Brightscout",
-                     "author":  "Brightscout Careers",
-                     "postedAt":  "2026-12-06",
-                     "location":  "LATAM (Remote)",
-                     "url":  "https://www.brightscout.com",
-                     "contactEmail":  "careers@brightscout.com",
-                     "outreachMessage":  "Hi Brightscout team, I\u0027m reaching out regarding your remote QA Analyst opening for LATAM. I bring 4+ years of functional, regression, and end-to-end testing across SaaS and web platforms, REST \u0026 GraphQL API validation with Postman, SQL data verification, and JavaScript/ReactJs familiarity from Telefonica, TestRigor, and Rappi. Attached is my tailored CV!",
-                     "cv":  {
-                                "headline":  "QA Analyst | Web, SaaS \u0026 API Testing (REST \u0026 GraphQL)",
-                                "summary":  "QA Analyst with 4+ years of experience in manual, functional, regression, and end-to-end testing of SaaS and web-based applications, REST and GraphQL API validation with Postman, SQL backend verification, and Agile/Scrum defect tracking in Jira.",
-                                "highlights":  [
-                                                   "Executed manual, functional, regression, smoke, and end-to-end testing across UI, APIs, and backend logic at Telefonica, TestRigor, NewFold Digital, and Rappi.",
-                                                   "Validated REST and GraphQL APIs using Postman and verified backend data integrity with SQL.",
-                                                   "Collaborated with developers, product managers, and designers in Agile/Scrum sprints using Jira and GitLab."
-                                               ],
-                                "stack":  [
-                                              "Manual \u0026 Exploratory Testing",
-                                              "REST \u0026 GraphQL",
-                                              "Postman",
-                                              "SQL (MySQL, PostgreSQL)",
-                                              "Playwright",
-                                              "Cypress",
-                                              "Jira",
-                                              "JavaScript / ReactJs"
-                                          ]
-                            }
-                 },
-                 {
-                     "id":  "2026-12-06-docusign-tech-support-expert",
-                     "role":  "Tech Support Specialist",
-                     "language":  "en",
-                     "title":  "Technical Support Expert",
-                     "company":  "DocuSign",
-                     "author":  "DocuSign Careers",
-                     "postedAt":  "2026-12-06",
-                     "location":  "Argentina (Remote)",
-                     "url":  "https://careers.docusign.com",
-                     "outreachMessage":  "Hi DocuSign Talent team, I\u0027m applying for the remote Technical Support Expert role in Argentina. I bring 4+ years of experience troubleshooting SaaS platforms, analyzing system anomalies and producing incident reports, validating REST \u0026 GraphQL APIs with Postman, running SQL diagnostics, and maintaining server/database connections at Telefonica, TestRigor, and Rappi, with native Spanish and C1 English.",
-                     "cv":  {
-                                "headline":  "Technical Support Expert | SaaS Troubleshooting, APIs, SQL \u0026 Cloud Monitoring",
-                                "summary":  "Technical Support \u0026 QA Specialist with 4+ years of experience troubleshooting SaaS and web platforms, analyzing system anomalies, producing incident reports, validating REST and GraphQL APIs, and maintaining servers and database connections.",
-                                "highlights":  [
-                                                   "Analyzed and documented system anomalies, produced incident reports, and maintained servers and database connections at Telefonica.",
-                                                   "Reproduced SaaS platform defects and validated REST/GraphQL API payloads with Postman and Jira at TestRigor and Rappi.",
-                                                   "Monitored environments and investigated issues using Splunk, Grafana, Kibana, and SQL diagnostics."
-                                               ],
-                                "stack":  [
-                                              "Jira \u0026 Confluence",
-                                              "Splunk / Grafana / Kibana",
-                                              "REST \u0026 GraphQL",
-                                              "Postman",
-                                              "SQL (MySQL, PostgreSQL, Redis)",
-                                              "AWS / Azure / GCP",
-                                              "Python",
-                                              "Bash"
-                                          ]
-                            },
-                     "contactEmail":  "serviceomp@test957.com"
-                 },
-                 {
-                     "id":  "2026-12-06-rambpo-tech-support",
-                     "role":  "Tech Support Specialist",
-                     "language":  "en",
-                     "title":  "Technical Support I",
-                     "company":  "RAM BPO",
-                     "author":  "RAM BPO Recruiting",
-                     "postedAt":  "2026-12-06",
-                     "location":  "Argentina (Remote)",
-                     "url":  "https://www.rambpo.com",
-                     "contactEmail":  "jelou@rambpo.com",
-                     "outreachMessage":  "Hi RAM BPO team, I\u0027m reaching out regarding your remote Technical Support I opening in Argentina. I have 4+ years of experience supporting SaaS platforms, managing Jira incident lifecycles, running SQL diagnostics, and validating REST/GraphQL APIs at Telefonica, TestRigor, and Rappi, along with native Spanish and C1 English. Sharing my tailored CV!",
-                     "cv":  {
-                                "headline":  "Technical Support Specialist | SaaS, APIs, SQL Diagnostics \u0026 Incident Management",
-                                "summary":  "Technical Support \u0026 QA Specialist with 4+ years of experience supporting SaaS platforms, reproducing technical issues, validating REST and GraphQL APIs, running SQL backend diagnostics, and managing defect lifecycles in Jira.",
-                                "highlights":  [
-                                                   "Analyzed and documented system anomalies and maintained server and database connections at Telefonica.",
-                                                   "Investigated and tracked SaaS platform issues in Jira with clear reproduction steps at TestRigor and Rappi.",
-                                                   "Validated REST/GraphQL API payloads with Postman and monitored logs with Splunk, Grafana, and Kibana."
-                                               ],
-                                "stack":  [
-                                              "Jira \u0026 Confluence",
-                                              "Splunk / Grafana / Kibana",
-                                              "Postman",
-                                              "REST \u0026 GraphQL",
-                                              "SQL (MySQL, PostgreSQL, SQLite)",
-                                              "AWS / Azure / GCP",
-                                              "Python",
-                                              "Bash"
-                                          ]
-                            }
-                 },
-                 {
-                     "id":  "2026-12-06-devlane-cloud-sre",
-                     "role":  "Cloud",
-                     "language":  "en",
-                     "title":  "Senior Site Reliability Engineer (AWS, GCP, Azure)",
-                     "company":  "Devlane",
-                     "author":  "Devlane Talent",
-                     "postedAt":  "2026-12-06",
-                     "location":  "LATAM (Remote)",
-                     "url":  "https://www.devlane.com",
-                     "contactEmail":  "hello@devlane.com",
-                     "outreachMessage":  "Hi Devlane team, I noticed your remote Senior Site Reliability Engineer (AWS, GCP, Azure) opening for LATAM. At Telefonica and Rappi I\u0027ve configured, deployed, and maintained servers and database connections, automated backend tasks, and supported release readiness using AWS, GCP, Azure, Docker, GitLab CI, Jenkins, Python, and Grafana/Splunk. Attached is my tailored CV!",
-                     "cv":  {
-                                "headline":  "Senior Site Reliability Engineer | AWS, GCP, Azure, Docker \u0026 Observability",
-                                "summary":  "Cloud \u0026 Reliability-focused Engineer with 4+ years of experience across SaaS infrastructure, server configuration and deployment, database connectivity, task automation, and incident analysis using AWS, GCP, Azure, Docker, GitLab CI, Jenkins, Python, and Grafana/Splunk/Kibana.",
-                                "highlights":  [
-                                                   "Configured, deployed, and maintained servers and database connections to ensure service availability at Telefonica.",
-                                                   "Automated software development tasks and managed server libraries at Rappi, SA.",
-                                                   "Hands-on experience with AWS, GCP, Azure, Docker, GitLab CI, Jenkins, Python, Bash, and Grafana/Splunk/Kibana."
-                                               ],
-                                "stack":  [
-                                              "AWS",
-                                              "GCP",
-                                              "Azure",
-                                              "Docker",
-                                              "GitLab CI \u0026 Jenkins",
-                                              "Python",
-                                              "Bash",
-                                              "Grafana / Splunk / Kibana"
-                                          ]
-                            }
-                 },
-                 {
-                     "id":  "2026-12-06-makai-labs-azure-cloud",
-                     "role":  "Cloud",
-                     "language":  "en",
-                     "title":  "Senior Azure Platform / DevOps Engineer",
-                     "company":  "Makai Labs",
-                     "author":  "Makai Labs Recruiting",
-                     "postedAt":  "2026-12-06",
-                     "location":  "Argentina / LATAM (Remote)",
-                     "url":  "https://makailabs.ai",
-                     "contactEmail":  "info@makailabs.ai",
-                     "outreachMessage":  "Hi Makai Labs team, I\u0027m reaching out regarding your remote Senior Azure Platform / DevOps Engineer search in Argentina/LATAM. With hands-on experience configuring and deploying servers and database connections at Telefonica, backend task automation at Rappi, and a stack covering Azure, AWS, GCP, Docker, GitLab CI, Jenkins, Python, and Bash, I\u0027d love to connect.",
-                     "cv":  {
-                                "headline":  "Senior Azure Platform / DevOps Engineer | Azure, Docker, CI/CD \u0026 Server Automation",
-                                "summary":  "Cloud \u0026 Platform Engineer with 4+ years of experience configuring, deploying, and maintaining servers and database connections, automating backend tasks, and supporting release readiness across Azure, AWS, GCP, Docker, GitLab CI, Jenkins, Python, and Bash.",
-                                "highlights":  [
-                                                   "Configured, deployed, and maintained servers and database connections to ensure service availability at Telefonica.",
-                                                   "Automated software development tasks and managed server libraries at Rappi, SA.",
-                                                   "Supported release readiness, regression validation, and incident reporting using Azure, Docker, GitLab CI, Jenkins, and Python."
-                                               ],
-                                "stack":  [
-                                              "Azure",
-                                              "AWS / GCP",
-                                              "Docker",
-                                              "GitLab CI \u0026 Jenkins",
-                                              "Python",
-                                              "Bash",
-                                              "PostgreSQL / MySQL / Redis",
-                                              "Grafana / Splunk / Kibana"
-                                          ]
-                            }
-                 },
-                 {
-                     "id":  "2026-12-06-trg-devops-engineer",
+                     "id":  "2026-12-07-15-trg-rd-devops-engineer",
                      "role":  "DevOps",
                      "language":  "en",
                      "title":  "DevOps Engineer",
                      "company":  "TRG Research and Development",
-                     "author":  "TRG Talent Acquisition",
-                     "postedAt":  "2026-12-06",
+                     "author":  "TRG R\u0026D Talent Acquisition",
+                     "postedAt":  "2026-12-07",
                      "location":  "Argentina (Remote)",
-                     "url":  "https://www.trgint.com",
-                     "outreachMessage":  "Hi TRG Talent team, I\u0027m applying for your remote DevOps Engineer opening in Argentina. At Telefonica and Rappi I\u0027ve configured, deployed, and maintained servers and database connections, automated development tasks, and supported release readiness with Docker, GitLab CI, Jenkins, Python, Bash, AWS/GCP/Azure, and Grafana/Splunk/Kibana.",
+                     "url":  "https://trginternational.com",
+                     "outreachMessage":  "Hi TRG R\u0026D team! I\u0027m Franco Pietrafesa, a Buenos Aires-based Cloud \u0026 DevOps-oriented Engineer (Telefonica, Rappi) with hands-on experience in Docker, Python, Bash, Redis, PostgreSQL/MySQL, AWS, Azure, GitLab CI, Jenkins, and Grafana/Splunk/Kibana. Your Argentina-remote DevOps Engineer role aligns well with my background—happy to share my CV.",
                      "cv":  {
-                                "headline":  "DevOps Engineer | Server Automation, Docker, CI/CD, Python \u0026 Observability",
-                                "summary":  "Cloud \u0026 DevOps-oriented Engineer with 4+ years of experience in server configuration and deployment, database connectivity, task automation, release readiness, and incident analysis using Docker, GitLab CI, Jenkins, Python, Bash, AWS/GCP/Azure, and Grafana/Splunk/Kibana.",
+                                "headline":  "DevOps Engineer | Docker, Python, Bash, Redis, CI/CD \u0026 Cloud Operations",
+                                "summary":  "Cloud and DevOps-oriented Engineer with hands-on experience in server configuration, deployment, database maintenance, Python/Bash automation, Docker, CI/CD pipelines, and observability.",
                                 "highlights":  [
-                                                   "Configured, deployed, and maintained servers and database connections to ensure service availability at Telefonica.",
-                                                   "Automated software development tasks and managed server libraries at Rappi, SA.",
-                                                   "Analyzed system anomalies, produced incident reports, and supported release readiness with Grafana, Splunk, and Kibana."
+                                                   "Configure, deploy, and maintain servers and database connections to ensure service availability at Telefonica",
+                                                   "Automated software development tasks and managed server libraries at Rappi",
+                                                   "Experience with Docker, Python, Bash, Redis, AWS, Azure, GitLab CI, Jenkins, and Grafana"
                                                ],
                                 "stack":  [
                                               "Docker",
-                                              "GitLab CI \u0026 Jenkins",
                                               "Python",
                                               "Bash",
-                                              "AWS / GCP / Azure",
-                                              "PostgreSQL / MySQL / Redis",
-                                              "Grafana / Splunk / Kibana"
+                                              "Redis",
+                                              "AWS",
+                                              "Azure",
+                                              "GitLab CI",
+                                              "Jenkins",
+                                              "PostgreSQL",
+                                              "Grafana"
                                           ]
                             },
-                     "contactEmail":  "sales@trgint.com"
+                     "contactEmail":  "marketing@trginternational.com",
+                     "status":  "sent"
                  },
                  {
-                     "id":  "2026-12-06-allata-devops-engineer",
+                     "id":  "2026-12-07-16-nortal-senior-sre",
                      "role":  "DevOps",
                      "language":  "en",
-                     "title":  "DevOps Engineer",
-                     "company":  "Allata",
-                     "author":  "Allata Careers",
-                     "postedAt":  "2026-12-06",
-                     "location":  "Argentina (Remote)",
-                     "url":  "https://www.allata.com",
-                     "outreachMessage":  "Hi Allata Careers team, I\u0027m reaching out regarding your remote DevOps Engineer role in Argentina. With 4+ years of experience configuring and deploying servers and database connections at Telefonica, automating backend tasks at Rappi, and working with AWS, Azure, GCP, Docker, GitLab CI, Jenkins, Python, and Bash, I\u0027d love to be considered.",
+                     "title":  "Senior Site Reliability Engineer",
+                     "company":  "Nortal",
+                     "author":  "Nortal Talent Acquisition",
+                     "postedAt":  "2026-12-07",
+                     "location":  "Remote (Latin America)",
+                     "url":  "https://nortal.com/careers/",
+                     "outreachMessage":  "Hi Nortal Talent Acquisition team! I\u0027m Franco Pietrafesa, a Buenos Aires-based Cloud \u0026 QA Engineer (Telefonica, TestRigor, Rappi) with experience in server and database operations, release readiness, incident reporting, AWS, Docker, GitLab CI, Jenkins, and observability with Grafana, Splunk, and Kibana. I\u0027d love to connect regarding your Senior Site Reliability Engineer role in LATAM.",
                      "cv":  {
-                                "headline":  "DevOps Engineer | Cloud Infrastructure, Docker, CI/CD \u0026 Automation",
-                                "summary":  "Cloud \u0026 DevOps-oriented Engineer with 4+ years of experience configuring and deploying servers, maintaining database connections, automating development tasks, and supporting CI/CD release readiness across AWS, Azure, GCP, Docker, GitLab CI, Jenkins, Python, and Bash.",
+                                "headline":  "Site Reliability Engineer (SRE) | Cloud (AWS, Azure, GCP), Grafana, Splunk, Kibana \u0026 CI/CD",
+                                "summary":  "Cloud and Reliability-focused Engineer with 4+ years of experience across server/database operations, release validation, incident analysis, and SaaS quality assurance using AWS, Docker, CI/CD, and Grafana/Splunk/Kibana.",
                                 "highlights":  [
-                                                   "Configured, deployed, and maintained servers and database connections to ensure service availability at Telefonica.",
-                                                   "Automated software development tasks and managed server libraries at Rappi, SA.",
-                                                   "Supported release readiness, regression validation, and incident reporting using GitLab CI, Jenkins, Grafana, and Splunk."
+                                                   "Configure, deploy, and maintain servers and database connections and produce incident reports at Telefonica",
+                                                   "Support release readiness by validating fixes, verifying regressions, and ensuring smooth deployments",
+                                                   "Hands-on with AWS, Azure, GCP, Docker, GitLab CI, Jenkins, Grafana, Splunk, and Kibana"
                                                ],
                                 "stack":  [
-                                              "AWS / Azure / GCP",
+                                              "AWS",
+                                              "Grafana",
+                                              "Splunk",
+                                              "Kibana",
                                               "Docker",
-                                              "GitLab CI \u0026 Jenkins",
+                                              "GitLab CI",
+                                              "Jenkins",
                                               "Python",
                                               "Bash",
-                                              "PostgreSQL / MySQL / Redis",
-                                              "Grafana / Splunk / Kibana"
+                                              "PostgreSQL"
                                           ]
                             },
-                     "contactEmail":  "marketing@allata.com"
+                     "contactEmail":  "info@nortal.com",
+                     "status":  "sent"
                  }
              ]
 }
